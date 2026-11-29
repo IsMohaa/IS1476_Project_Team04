@@ -1,0 +1,5 @@
+openjdk version "21.0.12.1" 2026-08-18
+OpenJDK Runtime Environment (build 21.0.12.1+1-1-deb13u1-Debian)
+OpenJDK 64-Bit Server VM (build 21.0.12.1+1-1-deb13u1-Debian, mixed mode, sharing)
+Compilation successful; two runs identical. Original source unchanged.
+52e0016dbee87d67f53c56c0883ca8f503d24d831928353e49830d1f435ae120  /mnt/data/requirements/05_IS1476_Registration_System.zip

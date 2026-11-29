@@ -1,0 +1,9 @@
+Current recheck performed by ChatGPT using the supplied unmodified source and AI_R1_R6.java.
+Command: bash run-ai-checks.sh
+openjdk version "21.0.12.1" 2026-08-18
+OpenJDK Runtime Environment (build 21.0.12.1+1-1-deb13u1-Debian)
+OpenJDK 64-Bit Server VM (build 21.0.12.1+1-1-deb13u1-Debian, mixed mode, sharing)
+Result: compilation successful; 34 checks, 26 PASS, 8 FAIL.
+Recheck_Results.tsv is byte-identical to the previous AI_Test_Results.tsv (cmp succeeded).
+One failed case (AI-R1-21) depends on provisional assumptions A1/A2; not a confirmed policy defect.
+No independent student execution or browser end-to-end test is claimed.

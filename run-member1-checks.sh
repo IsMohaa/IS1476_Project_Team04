@@ -2,7 +2,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 mkdir -p system/out system/out-tests
-qa=Member1/Final_Deliverables/tests/qa
+qa=Test_Evidence/Member1/Final_Deliverables/tests/qa
 javac -d system/out system/src/registration/*.java
 javac -cp system/out -d system/out-tests "$qa/AI_R1_R6.java" "$qa/R1R6Supplement.java"
 case "$(uname -s)" in MINGW*|MSYS*|CYGWIN*) sep=';' ;; *) sep=':' ;; esac

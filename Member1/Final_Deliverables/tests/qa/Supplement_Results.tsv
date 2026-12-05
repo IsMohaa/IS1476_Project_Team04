@@ -1,0 +1,13 @@
+ID	Requirement	Technique	Condition	Input (synthetic)	Expected	Actual	Result	Defect
+SUP-01	R1.1 / 1.4	BVA	Repeat below limit	GPA=3.0; completed=80; load=14+3; prior=D; late=false	OK	OK	PASS	-
+SUP-02	R1.1 / 1.4	BVA	Repeat exactly at limit	GPA=3.0; completed=80; load=15+3; prior=D; late=false	OK	R1-CREDIT-LIMIT	FAIL	DEF-07
+SUP-03	R1.1 / 1.4	BVA	Repeat above limit	GPA=3.0; completed=80; load=16+3; prior=D; late=false	R1-CREDIT-LIMIT	R1-CREDIT-LIMIT	PASS	-
+SUP-04	R1.2 / 1.1	Decision table / BVA	Warning and graduating below 12	GPA=1.85; completed=119; load=8+3; prior=null; late=false	OK	OK	PASS	-
+SUP-05	R1.2 / 1.1	Decision table / BVA	Warning and graduating at 12	GPA=1.85; completed=119; load=9+3; prior=null; late=false	OK	R1-CREDIT-LIMIT	FAIL	DEF-07
+SUP-06	R1.2 / 1.1	Decision table / BVA	Warning and graduating above 12	GPA=1.85; completed=119; load=10+3; prior=null; late=false	R1-CREDIT-LIMIT	R1-CREDIT-LIMIT	PASS	-
+SUP-07	R6.1 / 2.2	EP	A-minus blocks repeat	GPA=3.0; completed=80; load=6+3; prior=A-; late=false	R6-REPEAT	R6-REPEAT	PASS	-
+SUP-08	R6.1 / 5.2	EP	Failed course can be repeated (F synthetic)	GPA=3.0; completed=80; load=6+3; prior=F; late=false	OK	OK	PASS	-
+SUP-09	R1 / R5 / R6 / 6.1	Decision table	Late repeat with excessive credits: R1 first	GPA=3.0; completed=80; load=16+3; prior=D; late=true	R1-CREDIT-LIMIT	R5-ADD-WINDOW	FAIL	DEF-04
+SUP-10	R5 / R6 / 6.1	Decision table	Late repeat at allowed load with prior C: R5 first	GPA=3.0; completed=80; load=6+3; prior=C; late=true	R5-ADD-WINDOW	R5-ADD-WINDOW	PASS	-
+SUP-11	R1.3 / R6 / 1.4	BVA	Graduating repeat exactly at 21	GPA=3.0; completed=119; load=18+3; prior=D; late=false	OK	R1-CREDIT-LIMIT	FAIL	DEF-07
+SUP-12	R6.1 / 5.2	EP	No prior grade: first attempt	GPA=3.0; completed=80; load=6+3; prior=null; late=false	OK	OK	PASS	-

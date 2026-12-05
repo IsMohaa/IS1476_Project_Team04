@@ -16,19 +16,19 @@
 
 | ID | File or folder |
 | --- | --- |
-| D1 | [Quality requirements](Member1/D1_Quality_Requirements.docx) |
-| D2 | [Ambiguity log](Member1/D2_Ambiguity_Log.docx) |
+| D1 | [Quality requirements](Member1/IS1476_D1_Quality_Requirements_Member1/D1_Quality_Requirements.docx) |
+| D2 | [Ambiguity log](Member1/IS1476_D2_Ambiguity_Log_Member1/D2_Ambiguity_Log.docx), [client rulings supplement](Test_Evidence/Member1/Final_Deliverables/D2_Client_Rulings_Supplement.md) |
 | D3 | [Test plan and cases](member3/IS1476_D3_Test_Plan_and_Cases_Member3.docx) |
 | D4 | [Member 2 automation](Member2/), [Member 3 automation](member3/D4_Automated_Tests/), [R1/R6 tests](Test_Evidence/Member1/Final_Deliverables/tests/qa/) |
 | D5 | [Defect log](member3/IS1476_D5_Defect_Log_Member3.docx) |
 | D6 | [Usability evaluation](member4/IS1476_D6_Usability_Evaluation_Member4/) |
 | D7 | [Quality report](member4/IS1476_D7_Quality_Report_Member4/) |
-| D8 | [Work allocation - existing signed record](Member1/D8_Work_Allocation.docx) |
+| D8 | [Work allocation - existing signed record](Member1/IS1476_D8_Work_Allocation_Member1/D8_Work_Allocation.docx) |
 | D9 | [Presentation](member4/IS1476_D9_Presentation_Group4/) |
 
 ## Tests and supporting evidence
 
-Member 1's main folder has only D1, D2 and D8. Other files were moved to [Test_Evidence/Member1](Test_Evidence/Member1/) so the team keeps its tests, results, client evidence and earlier contributions. The earlier signed D8 was not changed.
+Member 1's main folder has one folder for each of D1, D2 and D8. The three original Word files are restored without changing their contents. Read D2 with the client rulings supplement. The original [cover](Test_Evidence/Member1/Final_Deliverables/Cover_Page.docx) and [appendices](Test_Evidence/Member1/Final_Deliverables/Appendices_A_to_D_Evidence.docx) are kept in the shared evidence folder. Other files were moved to [Test_Evidence/Member1](Test_Evidence/Member1/) so the team keeps its tests, results, client evidence and earlier contributions. The earlier signed D8 was not changed.
 
 - [R1/R6 revised results](Test_Evidence/Member1/Final_Deliverables/tests/qa/Revised_Results.tsv): 34 checks, 27 pass and 7 fail.
 - [Extra R1/R6 results](Test_Evidence/Member1/Final_Deliverables/tests/qa/Supplement_Results.tsv): 12 checks, 8 pass and 4 fail. These support existing defects DEF-07 and DEF-04.

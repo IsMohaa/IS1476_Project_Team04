@@ -1,0 +1,802 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="JUnit Jupiter" tests="54" skipped="0" failures="16" errors="0" time="1.326" hostname="vm" timestamp="2026-12-05T02:54:41">
+<properties>
+<property name="file.encoding" value="UTF-8"/>
+<property name="file.separator" value="/"/>
+<property name="http.nonProxyHosts" value="localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local"/>
+<property name="https.proxyHost" value="127.0.0.1"/>
+<property name="https.proxyPort" value="35511"/>
+<property name="java.class.path" value="junit-platform-console-standalone.jar"/>
+<property name="java.class.version" value="65.0"/>
+<property name="java.home" value="/usr/lib/jvm/java-21-openjdk-amd64"/>
+<property name="java.io.tmpdir" value="/tmp"/>
+<property name="java.library.path" value="/usr/java/packages/lib:/usr/lib/x86_64-linux-gnu/jni:/lib/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu:/usr/lib/jni:/lib:/usr/lib"/>
+<property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+<property name="java.runtime.version" value="21.0.13.1+2-1-24.04.1-Ubuntu"/>
+<property name="java.specification.name" value="Java Platform API Specification"/>
+<property name="java.specification.vendor" value="Oracle Corporation"/>
+<property name="java.specification.version" value="21"/>
+<property name="java.vendor" value="Ubuntu"/>
+<property name="java.vendor.url" value="https://ubuntu.com/"/>
+<property name="java.vendor.url.bug" value="https://bugs.launchpad.net/ubuntu/+source/openjdk-21"/>
+<property name="java.version" value="21.0.13.1"/>
+<property name="java.version.date" value="2026-11-17"/>
+<property name="java.vm.compressedOopsMode" value="32-bit"/>
+<property name="java.vm.info" value="mixed mode, sharing"/>
+<property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+<property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+<property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+<property name="java.vm.specification.version" value="21"/>
+<property name="java.vm.vendor" value="Ubuntu"/>
+<property name="java.vm.version" value="21.0.13.1+2-1-24.04.1-Ubuntu"/>
+<property name="javax.net.ssl.trustStore" value="/etc/ssl/certs/java/cacerts"/>
+<property name="javax.net.ssl.trustStoreType" value="JKS"/>
+<property name="jdk.debug" value="release"/>
+<property name="jdk.http.auth.proxying.disabledSchemes" value=""/>
+<property name="jdk.http.auth.tunneling.disabledSchemes" value=""/>
+<property name="line.separator" value="
+"/>
+<property name="native.encoding" value="ANSI_X3.4-1968"/>
+<property name="os.arch" value="amd64"/>
+<property name="os.name" value="Linux"/>
+<property name="os.version" value="6.18.44-fc-v1252"/>
+<property name="path.separator" value=":"/>
+<property name="stderr.encoding" value="ANSI_X3.4-1968"/>
+<property name="stdout.encoding" value="ANSI_X3.4-1968"/>
+<property name="sun.arch.data.model" value="64"/>
+<property name="sun.boot.library.path" value="/usr/lib/jvm/java-21-openjdk-amd64/lib"/>
+<property name="sun.cpu.endian" value="little"/>
+<property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+<property name="sun.java.command" value="junit-platform-console-standalone.jar execute --disable-banner --disable-ansi-colors --details-theme=ascii --class-path build/app:build/tests --select-package qa --reports-dir test-reports"/>
+<property name="sun.java.launcher" value="SUN_STANDARD"/>
+<property name="sun.jnu.encoding" value="ANSI_X3.4-1968"/>
+<property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+<property name="user.country" value="US"/>
+<property name="user.dir" value="/home/claude/proj/srs"/>
+<property name="user.home" value="/root"/>
+<property name="user.language" value="en"/>
+<property name="user.name" value="root"/>
+<property name="user.timezone" value="Asia/Riyadh"/>
+</properties>
+<testcase name="everyGradeOnTheScaleSatisfies(String)[5]" classname="qa.R2PrerequisiteTest$RuleFunction" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.R2PrerequisiteTest]/[nested-class:RuleFunction]/[test-template:everyGradeOnTheScaleSatisfies(java.lang.String)]/[test-template-invocation:#5]
+display-name: R2-10 [R2.2, EP] grade C+ satisfies the prerequisite
+]]></system-out>
+</testcase>
+<testcase name="sectionsWithAGapAreBothRegistered()" classname="qa.R4TimetableConflictTest$ThroughTheRegistry" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.R4TimetableConflictTest]/[nested-class:ThroughTheRegistry]/[method:sectionsWithAGapAreBothRegistered()]
+display-name: R4-15 [R4.1, EP, seed] Sara adds IS1476-01 then IS1474-01, ten minutes apart - both registered
+]]></system-out>
+</testcase>
+<testcase name="everyGradeOnTheScaleSatisfies(String)[6]" classname="qa.R2PrerequisiteTest$RuleFunction" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.R2PrerequisiteTest]/[nested-class:RuleFunction]/[test-template:everyGradeOnTheScaleSatisfies(java.lang.String)]/[test-template-invocation:#6]
+display-name: R2-10 [R2.2, EP] grade C satisfies the prerequisite
+]]></system-out>
+</testcase>
+<testcase name="everyGradeOnTheScaleSatisfies(String)[3]" classname="qa.R2PrerequisiteTest$RuleFunction" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.R2PrerequisiteTest]/[nested-class:RuleFunction]/[test-template:everyGradeOnTheScaleSatisfies(java.lang.String)]/[test-template-invocation:#3]
+display-name: R2-10 [R2.2, EP] grade B+ satisfies the prerequisite
+]]></system-out>
+</testcase>
+<testcase name="everyGradeOnTheScaleSatisfies(String)[4]" classname="qa.R2PrerequisiteTest$RuleFunction" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.R2PrerequisiteTest]/[nested-class:RuleFunction]/[test-template:everyGradeOnTheScaleSatisfies(java.lang.String)]/[test-template-invocation:#4]
+display-name: R2-10 [R2.2, EP] grade B satisfies the prerequisite
+]]></system-out>
+</testcase>
+<testcase name="everyGradeOnTheScaleSatisfies(String)[1]" classname="qa.R2PrerequisiteTest$RuleFunction" time="0.005">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.R2PrerequisiteTest]/[nested-class:RuleFunction]/[test-template:everyGradeOnTheScaleSatisfies(java.lang.String)]/[test-template-invocation:#1]
+display-name: R2-10 [R2.2, EP] grade A satisfies the prerequisite
+]]></system-out>
+</testcase>
+<testcase name="everyGradeOnTheScaleSatisfies(String)[2]" classname="qa.R2PrerequisiteTest$RuleFunction" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.R2PrerequisiteTest]/[nested-class:RuleFunction]/[test-template:everyGradeOnTheScaleSatisfies(java.lang.String)]/[test-template-invocation:#2]
+display-name: R2-10 [R2.2, EP] grade A- satisfies the prerequisite
+]]></system-out>
+</testcase>
+<testcase name="refusedClashLeavesTheSeatCountUnchanged()" classname="qa.EndToEndWebTest" time="0.142">
+<failure message="nobody was registered, so the free-seat count must not fall ==&gt; expected: &lt;18&gt; but was: &lt;17&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: nobody was registered, so the free-seat count must not fall ==> expected: <18> but was: <17>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+	at qa.EndToEndWebTest.refusedClashLeavesTheSeatCountUnchanged(EndToEndWebTest.java:149)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.EndToEndWebTest]/[method:refusedClashLeavesTheSeatCountUnchanged()]
+display-name: E2E-10 [R3.2, R4.1] after the refused clash, IS1478-02 shows the same number of free seats
+]]></system-out>
+</testcase>
+<testcase name="clashRefusalSaysItIsAClash()" classname="qa.EndToEndWebTest" time="0.409">
+<failure message="N1 - the student must be told which requirement was not met; the page says: &quot;Registration failed.&quot; ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: N1 - the student must be told which requirement was not met; the page says: "Registration failed." ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+	at qa.EndToEndWebTest.clashRefusalSaysItIsAClash(EndToEndWebTest.java:137)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.EndToEndWebTest]/[method:clashRefusalSaysItIsAClash()]
+display-name: E2E-09 [N1, R4.1] the refusal on the page tells Nawaf the section clashes with his timetable
+]]></system-out>
+</testcase>
+<testcase name="missingOneOfSeveralPrerequisitesIsRefusedOnThePage()" classname="qa.EndToEndWebTest" time="0.047">
+<failure message="IS1480 needs IS1241, IS1290 and IS1337; Reem has not passed IS1337. Page notice: Registered in IS1480-01 (IS1480). ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: IS1480 needs IS1241, IS1290 and IS1337; Reem has not passed IS1337. Page notice: Registered in IS1480-01 (IS1480). ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+	at qa.EndToEndWebTest.missingOneOfSeveralPrerequisitesIsRefusedOnThePage(EndToEndWebTest.java:100)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.EndToEndWebTest]/[method:missingOneOfSeveralPrerequisitesIsRefusedOnThePage()]
+display-name: E2E-06 [R2.1] Reem, without IS1337, presses Add on IS1480-01 - refused
+]]></system-out>
+</testcase>
+<testcase name="creditLimitIsCheckedBeforeConflicts()" classname="qa.R4TimetableConflictTest$RuleOrder" time="0.001">
+<failure message="Multiple Failures (1 failure)
+	org.opentest4j.AssertionFailedError: rules apply from R1 to R7, so R1 must reject first; got R4-TIME-CONFLICT ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.MultipleFailuresError"><![CDATA[org.opentest4j.MultipleFailuresError: Multiple Failures (1 failure)
+	org.opentest4j.AssertionFailedError: rules apply from R1 to R7, so R1 must reject first; got R4-TIME-CONFLICT ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:80)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:44)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:38)
+	at org.junit.jupiter.api.Assertions.assertAll(Assertions.java:2944)
+	at qa.R4TimetableConflictTest$RuleOrder.creditLimitIsCheckedBeforeConflicts(R4TimetableConflictTest.java:211)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	Suppressed: org.opentest4j.AssertionFailedError: rules apply from R1 to R7, so R1 must reject first; got R4-TIME-CONFLICT ==> expected: <true> but was: <false>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+		at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+		at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+		at qa.R4TimetableConflictTest$RuleOrder.lambda$creditLimitIsCheckedBeforeConflicts$1(R4TimetableConflictTest.java:213)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:682)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 8 more
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.R4TimetableConflictTest]/[nested-class:RuleOrder]/[method:creditLimitIsCheckedBeforeConflicts()]
+display-name: R4-20 [Section 5, ruling 6.1, added data] when R1 and R4 are both broken, R1 rejects
+]]></system-out>
+</testcase>
+<testcase name="refusalSaysItIsAClash()" classname="qa.R4TimetableConflictTest$ThroughTheRegistry" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.R4TimetableConflictTest]/[nested-class:ThroughTheRegistry]/[method:refusalSaysItIsAClash()]
+display-name: R4-19 [R4.1, N1, seed] the refusal tells the student the section clashes with their timetable
+]]></system-out>
+</testcase>
+<testcase name="signInPageListsEveryStudent()" classname="qa.EndToEndWebTest" time="0.007">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.EndToEndWebTest]/[method:signInPageListsEveryStudent()]
+display-name: E2E-01 [Section 1] the sign-in page lists every student in the seed data
+]]></system-out>
+</testcase>
+<testcase name="lowestPassingGradeSatisfies()" classname="qa.R2PrerequisiteTest$RuleFunction" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.R2PrerequisiteTest]/[nested-class:RuleFunction]/[method:lowestPassingGradeSatisfies()]
+display-name: R2-08 [R2.2, BVA] D - the lowest passing grade - satisfies the prerequisite
+]]></system-out>
+</testcase>
+<testcase name="missingSinglePrerequisiteIsRefused()" classname="qa.R2PrerequisiteTest$ThroughTheRegistry" time="0.001">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.R2PrerequisiteTest]/[nested-class:ThroughTheRegistry]/[method:missingSinglePrerequisiteIsRefused()]
+display-name: R2-13 [R2.1, seed] Abdullah has not passed IS1220 and is refused IS1474-01 under R2
+]]></system-out>
+</testcase>
+<testcase name="missingPrerequisiteIsRefusedOnThePage()" classname="qa.EndToEndWebTest" time="0.058">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.EndToEndWebTest]/[method:missingPrerequisiteIsRefusedOnThePage()]
+display-name: E2E-04 [R2.1] Abdullah, without IS1220, presses Add on IS1474-01 - refused, schedule unchanged
+]]></system-out>
+</testcase>
+<testcase name="dGradeInSeedDataSatisfies()" classname="qa.R2PrerequisiteTest$ThroughTheRegistry" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.R2PrerequisiteTest]/[nested-class:ThroughTheRegistry]/[method:dGradeInSeedDataSatisfies()]
+display-name: R2-15 [R2.2, BVA, seed] Turki passed IS1241 with D and may register in IS1476-01
+]]></system-out>
+</testcase>
+<testcase name="prerequisiteIsCheckedBeforeTheAddWindow()" classname="qa.R2PrerequisiteTest$RuleOrder" time="0.001">
+<failure message="Multiple Failures (1 failure)
+	org.opentest4j.AssertionFailedError: ruling 6.2: the prerequisite message is the correct one; got R5-ADD-WINDOW ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.MultipleFailuresError"><![CDATA[org.opentest4j.MultipleFailuresError: Multiple Failures (1 failure)
+	org.opentest4j.AssertionFailedError: ruling 6.2: the prerequisite message is the correct one; got R5-ADD-WINDOW ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:80)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:44)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:38)
+	at org.junit.jupiter.api.Assertions.assertAll(Assertions.java:2944)
+	at qa.R2PrerequisiteTest$RuleOrder.prerequisiteIsCheckedBeforeTheAddWindow(R2PrerequisiteTest.java:251)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	Suppressed: org.opentest4j.AssertionFailedError: ruling 6.2: the prerequisite message is the correct one; got R5-ADD-WINDOW ==> expected: <true> but was: <false>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+		at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+		at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+		at qa.R2PrerequisiteTest$RuleOrder.lambda$prerequisiteIsCheckedBeforeTheAddWindow$3(R2PrerequisiteTest.java:253)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:682)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 8 more
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.R2PrerequisiteTest]/[nested-class:RuleOrder]/[method:prerequisiteIsCheckedBeforeTheAddWindow()]
+display-name: R2-18 [Section 5, ruling 6.2, added data] after the add deadline a missing prerequisite rejects under R2, not R5
+]]></system-out>
+</testcase>
+<testcase name="clashOnOneDayOfSeveralIsAConflict()" classname="qa.R4TimetableConflictTest$WholeTimetables" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.R4TimetableConflictTest]/[nested-class:WholeTimetables]/[method:clashOnOneDayOfSeveralIsAConflict()]
+display-name: R4-12 [R4.1, EP] three-day section clashes on Thursday only - conflict
+]]></system-out>
+</testcase>
+<testcase name="missingLastOfSeveralPrerequisitesIsRefused()" classname="qa.R2PrerequisiteTest$ThroughTheRegistry" time="0.001">
+<failure message="Multiple Failures (2 failures)
+	org.opentest4j.AssertionFailedError: registered without IS1337: OK: Registered in IS1480-01 (IS1480). ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;
+	org.opentest4j.AssertionFailedError: refused by R2, not OK ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.MultipleFailuresError"><![CDATA[org.opentest4j.MultipleFailuresError: Multiple Failures (2 failures)
+	org.opentest4j.AssertionFailedError: registered without IS1337: OK: Registered in IS1480-01 (IS1480). ==> expected: <false> but was: <true>
+	org.opentest4j.AssertionFailedError: refused by R2, not OK ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:80)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:44)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:38)
+	at org.junit.jupiter.api.Assertions.assertAll(Assertions.java:2944)
+	at qa.R2PrerequisiteTest$ThroughTheRegistry.missingLastOfSeveralPrerequisitesIsRefused(R2PrerequisiteTest.java:177)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	Suppressed: org.opentest4j.AssertionFailedError: registered without IS1337: OK: Registered in IS1480-01 (IS1480). ==> expected: <false> but was: <true>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+		at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+		at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+		at qa.R2PrerequisiteTest$ThroughTheRegistry.lambda$missingLastOfSeveralPrerequisitesIsRefused$6(R2PrerequisiteTest.java:178)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:682)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 8 more
+	Suppressed: org.opentest4j.AssertionFailedError: refused by R2, not OK ==> expected: <true> but was: <false>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+		at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+		at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+		at qa.R2PrerequisiteTest$ThroughTheRegistry.lambda$missingLastOfSeveralPrerequisitesIsRefused$7(R2PrerequisiteTest.java:179)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:682)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 8 more
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.R2PrerequisiteTest]/[nested-class:ThroughTheRegistry]/[method:missingLastOfSeveralPrerequisitesIsRefused()]
+display-name: R2-14 [R2.1, seed] Reem lacks IS1337 (has the other two) and is refused IS1480-01 under R2
+]]></system-out>
+</testcase>
+<testcase name="singlePrerequisitePassed()" classname="qa.R2PrerequisiteTest$RuleFunction" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.R2PrerequisiteTest]/[nested-class:RuleFunction]/[method:singlePrerequisitePassed()]
+display-name: R2-02 [R2.1, EP] the single prerequisite has been passed
+]]></system-out>
+</testcase>
+<testcase name="gradeBelowDDoesNotSatisfy()" classname="qa.R2PrerequisiteTest$RuleFunction" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.R2PrerequisiteTest]/[nested-class:RuleFunction]/[method:gradeBelowDDoesNotSatisfy()]
+display-name: R2-09 [R2.2, BVA, added data] a grade below D (F) does not satisfy the prerequisite
+]]></system-out>
+</testcase>
+<testcase name="touchingSeedSectionsAreBothRegistered()" classname="qa.R4TimetableConflictTest$ThroughTheRegistry" time="0.002">
+<failure message="Multiple Failures (1 failure)
+	org.opentest4j.AssertionFailedError: R4.2 - touching sessions do not conflict: REJECTED R4-TIME-CONFLICT: Section IS1341-01 (SUN 10:50-11:40, TUE 10:50-11:40, THU 10:50-11:40) clashes with a section already on your schedule. ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.MultipleFailuresError"><![CDATA[org.opentest4j.MultipleFailuresError: Multiple Failures (1 failure)
+	org.opentest4j.AssertionFailedError: R4.2 - touching sessions do not conflict: REJECTED R4-TIME-CONFLICT: Section IS1341-01 (SUN 10:50-11:40, TUE 10:50-11:40, THU 10:50-11:40) clashes with a section already on your schedule. ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:80)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:44)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:38)
+	at org.junit.jupiter.api.Assertions.assertAll(Assertions.java:2944)
+	at qa.R4TimetableConflictTest$ThroughTheRegistry.touchingSeedSectionsAreBothRegistered(R4TimetableConflictTest.java:113)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	Suppressed: org.opentest4j.AssertionFailedError: R4.2 - touching sessions do not conflict: REJECTED R4-TIME-CONFLICT: Section IS1341-01 (SUN 10:50-11:40, TUE 10:50-11:40, THU 10:50-11:40) clashes with a section already on your schedule. ==> expected: <true> but was: <false>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+		at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+		at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+		at qa.R4TimetableConflictTest$ThroughTheRegistry.lambda$touchingSeedSectionsAreBothRegistered$1(R4TimetableConflictTest.java:115)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:682)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 8 more
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.R4TimetableConflictTest]/[nested-class:ThroughTheRegistry]/[method:touchingSeedSectionsAreBothRegistered()]
+display-name: R4-14 [R4.2, BVA, seed] Sara adds IS1382-01 then IS1341-01, which starts as it ends - both registered
+]]></system-out>
+</testcase>
+<testcase name="allOfSeveralPrerequisitesPassed()" classname="qa.R2PrerequisiteTest$RuleFunction" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.R2PrerequisiteTest]/[nested-class:RuleFunction]/[method:allOfSeveralPrerequisitesPassed()]
+display-name: R2-04 [R2.1, EP] all three prerequisites have been passed
+]]></system-out>
+</testcase>
+<testcase name="identicalTimetableIsRefused()" classname="qa.R4TimetableConflictTest$ThroughTheRegistry" time="0.001">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.R4TimetableConflictTest]/[nested-class:ThroughTheRegistry]/[method:identicalTimetableIsRefused()]
+display-name: R4-16 [R4.1, EP, seed] Nawaf has IS1480-01; IS1478-02 meets at the same times - refused under R4
+]]></system-out>
+</testcase>
+<testcase name="touchingSectionsAreBothAcceptedOnThePage()" classname="qa.EndToEndWebTest" time="0.091">
+<failure message="touching sessions do not conflict. Page notice: Registration failed. ==&gt; expected: &lt;[IS1382-01, IS1341-01]&gt; but was: &lt;[IS1382-01]&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: touching sessions do not conflict. Page notice: Registration failed. ==> expected: <[IS1382-01, IS1341-01]> but was: <[IS1382-01]>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at qa.EndToEndWebTest.touchingSectionsAreBothAcceptedOnThePage(EndToEndWebTest.java:111)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.EndToEndWebTest]/[method:touchingSectionsAreBothAcceptedOnThePage()]
+display-name: E2E-07 [R4.2] Sara adds IS1382-01 then IS1341-01, which starts as the first ends - both on the schedule
+]]></system-out>
+</testcase>
+<testcase name="oneSlotAgainstAnother(String, String, String, String, boolean)[8]" classname="qa.R4TimetableConflictTest$TwoSlots" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.R4TimetableConflictTest]/[nested-class:TwoSlots]/[test-template:oneSlotAgainstAnother(java.lang.String, java.lang.String, java.lang.String, java.lang.String, boolean)]/[test-template-invocation:#8]
+display-name: R4-08 [R4.2, EP] lies wholly inside the booked slot: SUN 10:10-10:40 -> conflict = true
+]]></system-out>
+</testcase>
+<testcase name="oneSlotAgainstAnother(String, String, String, String, boolean)[7]" classname="qa.R4TimetableConflictTest$TwoSlots" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.R4TimetableConflictTest]/[nested-class:TwoSlots]/[test-template:oneSlotAgainstAnother(java.lang.String, java.lang.String, java.lang.String, java.lang.String, boolean)]/[test-template-invocation:#7]
+display-name: R4-07 [R4.2, BVA] ends 1 minute before the booked slot starts: SUN 09:10-09:59 -> conflict = false
+]]></system-out>
+</testcase>
+<testcase name="oneSlotAgainstAnother(String, String, String, String, boolean)[9]" classname="qa.R4TimetableConflictTest$TwoSlots" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.R4TimetableConflictTest]/[nested-class:TwoSlots]/[test-template:oneSlotAgainstAnother(java.lang.String, java.lang.String, java.lang.String, java.lang.String, boolean)]/[test-template-invocation:#9]
+display-name: R4-09 [R4.2, EP] wholly encloses the booked slot: SUN 09:00-12:00 -> conflict = true
+]]></system-out>
+</testcase>
+<testcase name="refusedClashDoesNotTakeASeat()" classname="qa.R4TimetableConflictTest$ThroughTheRegistry" time="0.001">
+<failure message="the student was refused, so no seat may be counted as taken ==&gt; expected: &lt;18&gt; but was: &lt;17&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: the student was refused, so no seat may be counted as taken ==> expected: <18> but was: <17>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+	at qa.R4TimetableConflictTest$ThroughTheRegistry.refusedClashDoesNotTakeASeat(R4TimetableConflictTest.java:156)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.R4TimetableConflictTest]/[nested-class:ThroughTheRegistry]/[method:refusedClashDoesNotTakeASeat()]
+display-name: R4-17 [R4.1, R3.2, seed] a refused clashing attempt does not take a seat in the section
+]]></system-out>
+</testcase>
+<testcase name="droppedSeatGoesToTheNextStudent()" classname="qa.EndToEndWebTest" time="0.185">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.EndToEndWebTest]/[method:droppedSeatGoesToTheNextStudent()]
+display-name: E2E-03 [R3.1, R3.2, R3.3] the last seat is taken, the next student is refused, a drop frees it for them
+]]></system-out>
+</testcase>
+<testcase name="oneSlotAgainstAnother(String, String, String, String, boolean)[10]" classname="qa.R4TimetableConflictTest$TwoSlots" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.R4TimetableConflictTest]/[nested-class:TwoSlots]/[test-template:oneSlotAgainstAnother(java.lang.String, java.lang.String, java.lang.String, java.lang.String, boolean)]/[test-template-invocation:#10]
+display-name: R4-10 [R4.2, EP] is identical to the booked slot: SUN 10:00-10:50 -> conflict = true
+]]></system-out>
+</testcase>
+<testcase name="sectionsTouchingOnEveryDayDoNotConflict()" classname="qa.R4TimetableConflictTest$WholeTimetables" time="0.002">
+<failure message="expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:31)
+	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:231)
+	at qa.R4TimetableConflictTest$WholeTimetables.sectionsTouchingOnEveryDayDoNotConflict(R4TimetableConflictTest.java:95)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.R4TimetableConflictTest]/[nested-class:WholeTimetables]/[method:sectionsTouchingOnEveryDayDoNotConflict()]
+display-name: R4-13 [R4.2, BVA] sections that touch on all three shared days (IS1382-01 / IS1341-01) - no conflict
+]]></system-out>
+</testcase>
+<testcase name="clashingSectionIsRefusedOnThePage()" classname="qa.EndToEndWebTest" time="0.095">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.EndToEndWebTest]/[method:clashingSectionIsRefusedOnThePage()]
+display-name: E2E-08 [R4.1] Nawaf has IS1480-01 and presses Add on IS1478-02 (same times) - refused
+]]></system-out>
+</testcase>
+<testcase name="droppedSectionNoLongerClashes()" classname="qa.R4TimetableConflictTest$ThroughTheRegistry" time="0.001">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.R4TimetableConflictTest]/[nested-class:ThroughTheRegistry]/[method:droppedSectionNoLongerClashes()]
+display-name: R4-18 [R4.1, seed] a dropped section is no longer on the schedule, so it cannot clash
+]]></system-out>
+</testcase>
+<testcase name="courseWithoutPrerequisites()" classname="qa.R2PrerequisiteTest$RuleFunction" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.R2PrerequisiteTest]/[nested-class:RuleFunction]/[method:courseWithoutPrerequisites()]
+display-name: R2-01 [R2.1, EP] a course with no prerequisites is open to a student with no history
+]]></system-out>
+</testcase>
+<testcase name="oneSlotAgainstAnother(String, String, String, String, boolean)[2]" classname="qa.R4TimetableConflictTest$TwoSlots" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.R4TimetableConflictTest]/[nested-class:TwoSlots]/[test-template:oneSlotAgainstAnother(java.lang.String, java.lang.String, java.lang.String, java.lang.String, boolean)]/[test-template-invocation:#2]
+display-name: R4-02 [R4.2, BVA] starts 1 minute before the booked slot ends: SUN 10:49-11:40 -> conflict = true
+]]></system-out>
+</testcase>
+<testcase name="oneSlotAgainstAnother(String, String, String, String, boolean)[1]" classname="qa.R4TimetableConflictTest$TwoSlots" time="0.005">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.R4TimetableConflictTest]/[nested-class:TwoSlots]/[test-template:oneSlotAgainstAnother(java.lang.String, java.lang.String, java.lang.String, java.lang.String, boolean)]/[test-template-invocation:#1]
+display-name: R4-01 [R4.2, EP] different day and the same time: MON 10:00-10:50 -> conflict = false
+]]></system-out>
+</testcase>
+<testcase name="oneSlotAgainstAnother(String, String, String, String, boolean)[4]" classname="qa.R4TimetableConflictTest$TwoSlots" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.R4TimetableConflictTest]/[nested-class:TwoSlots]/[test-template:oneSlotAgainstAnother(java.lang.String, java.lang.String, java.lang.String, java.lang.String, boolean)]/[test-template-invocation:#4]
+display-name: R4-04 [R4.2, BVA] starts 1 minute after the booked slot ends: SUN 10:51-11:40 -> conflict = false
+]]></system-out>
+</testcase>
+<testcase name="creditLimitIsCheckedBeforePrerequisites()" classname="qa.R2PrerequisiteTest$RuleOrder" time="0.001">
+<failure message="Multiple Failures (1 failure)
+	org.opentest4j.AssertionFailedError: rules apply from R1 to R7, so R1 must reject first; got R2-PREREQUISITE ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.MultipleFailuresError"><![CDATA[org.opentest4j.MultipleFailuresError: Multiple Failures (1 failure)
+	org.opentest4j.AssertionFailedError: rules apply from R1 to R7, so R1 must reject first; got R2-PREREQUISITE ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:80)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:44)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:38)
+	at org.junit.jupiter.api.Assertions.assertAll(Assertions.java:2944)
+	at qa.R2PrerequisiteTest$RuleOrder.creditLimitIsCheckedBeforePrerequisites(R2PrerequisiteTest.java:234)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	Suppressed: org.opentest4j.AssertionFailedError: rules apply from R1 to R7, so R1 must reject first; got R2-PREREQUISITE ==> expected: <true> but was: <false>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+		at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+		at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+		at qa.R2PrerequisiteTest$RuleOrder.lambda$creditLimitIsCheckedBeforePrerequisites$1(R2PrerequisiteTest.java:236)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:682)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 8 more
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.R2PrerequisiteTest]/[nested-class:RuleOrder]/[method:creditLimitIsCheckedBeforePrerequisites()]
+display-name: R2-17 [Section 5, ruling 6.1, added data] when R1 and R2 are both broken, R1 rejects
+]]></system-out>
+</testcase>
+<testcase name="oneSlotAgainstAnother(String, String, String, String, boolean)[3]" classname="qa.R4TimetableConflictTest$TwoSlots" time="0">
+<failure message="R4-03: starts exactly when the booked slot ends (SUN 10:50-11:40 against SUN 10:00-10:50) ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: R4-03: starts exactly when the booked slot ends (SUN 10:50-11:40 against SUN 10:00-10:50) ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at qa.R4TimetableConflictTest$TwoSlots.oneSlotAgainstAnother(R4TimetableConflictTest.java:63)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.R4TimetableConflictTest]/[nested-class:TwoSlots]/[test-template:oneSlotAgainstAnother(java.lang.String, java.lang.String, java.lang.String, java.lang.String, boolean)]/[test-template-invocation:#3]
+display-name: R4-03 [R4.2, BVA] starts exactly when the booked slot ends: SUN 10:50-11:40 -> conflict = false
+]]></system-out>
+</testcase>
+<testcase name="prerequisiteRefusalSaysWhatIsMissing()" classname="qa.EndToEndWebTest" time="0.054">
+<failure message="N1 - the student must be told which requirement was not met; the page says: &quot;Registration failed.&quot; ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: N1 - the student must be told which requirement was not met; the page says: "Registration failed." ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+	at qa.EndToEndWebTest.prerequisiteRefusalSaysWhatIsMissing(EndToEndWebTest.java:91)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.EndToEndWebTest]/[method:prerequisiteRefusalSaysWhatIsMissing()]
+display-name: E2E-05 [N1, R2.1] the refusal on the page tells Abdullah he is missing the prerequisite IS1220
+]]></system-out>
+</testcase>
+<testcase name="oneSlotAgainstAnother(String, String, String, String, boolean)[6]" classname="qa.R4TimetableConflictTest$TwoSlots" time="0">
+<failure message="R4-06: ends exactly when the booked slot starts (SUN 09:10-10:00 against SUN 10:00-10:50) ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: R4-06: ends exactly when the booked slot starts (SUN 09:10-10:00 against SUN 10:00-10:50) ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at qa.R4TimetableConflictTest$TwoSlots.oneSlotAgainstAnother(R4TimetableConflictTest.java:63)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.R4TimetableConflictTest]/[nested-class:TwoSlots]/[test-template:oneSlotAgainstAnother(java.lang.String, java.lang.String, java.lang.String, java.lang.String, boolean)]/[test-template-invocation:#6]
+display-name: R4-06 [R4.2, BVA] ends exactly when the booked slot starts: SUN 09:10-10:00 -> conflict = false
+]]></system-out>
+</testcase>
+<testcase name="rejectionNamesEveryMissingPrerequisite()" classname="qa.R2PrerequisiteTest$ThroughTheRegistry" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.R2PrerequisiteTest]/[nested-class:ThroughTheRegistry]/[method:rejectionNamesEveryMissingPrerequisite()]
+display-name: R2-11 [R2.1, N1, added data] the rejection names every missing prerequisite
+]]></system-out>
+</testcase>
+<testcase name="oneSlotAgainstAnother(String, String, String, String, boolean)[5]" classname="qa.R4TimetableConflictTest$TwoSlots" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.R4TimetableConflictTest]/[nested-class:TwoSlots]/[test-template:oneSlotAgainstAnother(java.lang.String, java.lang.String, java.lang.String, java.lang.String, boolean)]/[test-template-invocation:#5]
+display-name: R4-05 [R4.2, BVA] ends 1 minute after the booked slot starts: SUN 09:10-10:01 -> conflict = true
+]]></system-out>
+</testcase>
+<testcase name="repeatingADCourseStillSatisfiesThePrerequisite()" classname="qa.R2PrerequisiteTest$ThroughTheRegistry" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.R2PrerequisiteTest]/[nested-class:ThroughTheRegistry]/[method:repeatingADCourseStillSatisfiesThePrerequisite()]
+display-name: R2-16 [ruling 2.3, added data] repeating a D course this term still satisfies it as a prerequisite
+]]></system-out>
+</testcase>
+<testcase name="emptyScheduleHasNoConflict()" classname="qa.R4TimetableConflictTest$WholeTimetables" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.R4TimetableConflictTest]/[nested-class:WholeTimetables]/[method:emptyScheduleHasNoConflict()]
+display-name: R4-11 [R4.1, EP] nothing on the schedule yet - no conflict
+]]></system-out>
+</testcase>
+<testcase name="oneOfSeveralPrerequisitesMissing(String, String, String)[1]" classname="qa.R2PrerequisiteTest$RuleFunction" time="0.001">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.R2PrerequisiteTest]/[nested-class:RuleFunction]/[test-template:oneOfSeveralPrerequisitesMissing(java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#1]
+display-name: R2-05 [R2.1, EP] one of three missing - the first one (IS1290:B,IS1337:C)
+]]></system-out>
+</testcase>
+<testcase name="singlePrerequisiteMissing()" classname="qa.R2PrerequisiteTest$RuleFunction" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.R2PrerequisiteTest]/[nested-class:RuleFunction]/[method:singlePrerequisiteMissing()]
+display-name: R2-03 [R2.1, EP] the single prerequisite has never been taken
+]]></system-out>
+</testcase>
+<testcase name="oneOfSeveralPrerequisitesMissing(String, String, String)[3]" classname="qa.R2PrerequisiteTest$RuleFunction" time="0">
+<failure message="R2.1 requires EVERY prerequisite; the last one is missing ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: R2.1 requires EVERY prerequisite; the last one is missing ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+	at qa.R2PrerequisiteTest$RuleFunction.oneOfSeveralPrerequisitesMissing(R2PrerequisiteTest.java:91)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.R2PrerequisiteTest]/[nested-class:RuleFunction]/[test-template:oneOfSeveralPrerequisitesMissing(java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#3]
+display-name: R2-07 [R2.1, EP] one of three missing - the last one (IS1241:B,IS1290:B)
+]]></system-out>
+</testcase>
+<testcase name="oneOfSeveralPrerequisitesMissing(String, String, String)[2]" classname="qa.R2PrerequisiteTest$RuleFunction" time="0">
+<failure message="R2.1 requires EVERY prerequisite; the middle one is missing ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: R2.1 requires EVERY prerequisite; the middle one is missing ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+	at qa.R2PrerequisiteTest$RuleFunction.oneOfSeveralPrerequisitesMissing(R2PrerequisiteTest.java:91)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.R2PrerequisiteTest]/[nested-class:RuleFunction]/[test-template:oneOfSeveralPrerequisitesMissing(java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#2]
+display-name: R2-06 [R2.1, EP] one of three missing - the middle one (IS1241:B,IS1337:C)
+]]></system-out>
+</testcase>
+<testcase name="unknownStudentDoesNotStopTheSystem()" classname="qa.EndToEndWebTest" time="0.047">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.EndToEndWebTest]/[method:unknownStudentDoesNotStopTheSystem()]
+display-name: E2E-11 [robustness] an unknown student id gives an error page and the system keeps serving
+]]></system-out>
+</testcase>
+<testcase name="addingASectionIsShownOnThePage()" classname="qa.EndToEndWebTest" time="0.056">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.EndToEndWebTest]/[method:addingASectionIsShownOnThePage()]
+display-name: E2E-02 [Section 1, R3] adding a section puts it on the schedule, adds its hours and takes one seat
+]]></system-out>
+</testcase>
+<testcase name="allPrerequisitesPassedIsRegistered()" classname="qa.R2PrerequisiteTest$ThroughTheRegistry" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:qa.R2PrerequisiteTest]/[nested-class:ThroughTheRegistry]/[method:allPrerequisitesPassedIsRegistered()]
+display-name: R2-12 [R2.1, seed] Lama has passed all three IS1480 prerequisites and is registered
+]]></system-out>
+</testcase>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]
+display-name: JUnit Jupiter
+]]></system-out>
+</testsuite>

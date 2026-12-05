@@ -1,0 +1,261 @@
+I am testing a Java application, the Al-Manara University Student Registration System, for a software quality course. Write a JUnit 5 test suite for two rules of its specification: R2 (Prerequisites) and R4 (Timetable conflicts).
+
+Requirements:
+- Derive the test cases from the specification below. Use equivalence partitioning and boundary value analysis, and test boundaries on both sides.
+- Test the rule functions directly and also test registration attempts through Registry.register.
+- One class named AiGeneratedR2R4Test in package aigen. JUnit 5.10 (junit-jupiter-api and junit-jupiter-params are available). Tests are run from the project folder, so the seed data is at Paths.get("data").
+- Give each test a @DisplayName that states the case and the requirement clause it tests.
+- Reply with the Java source file only.
+
+=== REQUIREMENTS.md (the client's specification) ===
+# Al-Manara University — Student Registration System
+## Requirements Specification
+
+**Document version:** 1.0
+**Status:** Approved for development
+**Client:** Deanship of Admission and Registration, Al-Manara University
+**Prepared for:** IS 1476 — Software Quality and Experience
+
+> Al-Manara University is a fictional institution. The course catalogue used in the seed
+> data mirrors a real Information Systems study plan so that the prerequisite structure
+> is realistic; the students, sections and enrolment figures are invented.
+
+---
+
+### 1. Purpose and scope
+
+The Student Registration System allows an enrolled student to view the sections offered in
+the current term, add sections to their schedule, and drop sections from it. The system
+enforces the university's registration regulations at the moment a student attempts to add
+or drop a section.
+
+The system is used by students directly. There is no administrative interface in this
+release, and no payment, transcript or grading functionality.
+
+### 2. Definitions
+
+**Term** — an academic semester, with a start date, an add deadline and a drop deadline.
+A term does not necessarily fall within a single calendar year; the second semester
+customarily begins in one year and ends in the next.
+
+**Course** — a catalogue entry with a code, a title, a credit-hour value and zero or more
+prerequisite courses.
+
+**Section** — one offered instance of a course, with a seat capacity and a weekly timetable
+of one or more meeting slots.
+
+**Schedule** — the set of sections a student is registered in for the current term.
+
+**Registered credit hours** — the sum of the credit hours of the courses on a student's
+schedule.
+
+### 3. Functional requirements
+
+#### R1 — Credit-hour load
+
+R1.1 A student may not register for more than **18 credit hours** in a term.
+
+R1.2 A student whose cumulative GPA is below 2.00 is on academic warning and may not
+register for more than **12 credit hours** in a term.
+
+R1.3 A graduating student may register for up to **21 credit hours**. A student is
+graduating when the credits remaining for the degree can be completed in one further term.
+
+R1.4 The degree requires 134 credit hours in total.
+
+#### R2 — Prerequisites
+
+R2.1 A student may register in a section only if they have **completed** every prerequisite
+of that course.
+
+R2.2 A prerequisite is satisfied by a grade of D or better.
+
+#### R3 — Section capacity
+
+R3.1 A student may not register in a section that is full.
+
+R3.2 A section is full when the number of registered students has reached its capacity.
+
+R3.3 Dropping a section returns the seat to the section immediately.
+
+#### R4 — Timetable conflicts
+
+R4.1 A student may not register in a section whose meeting times conflict with a section
+already on their schedule.
+
+R4.2 Two meeting slots conflict when they fall on the same day and overlap in time. A
+session that ends at the moment another begins does not conflict with it.
+
+#### R5 — Registration windows
+
+R5.1 Sections may be added from the first day of term up to and including the add deadline.
+
+R5.2 Sections may be dropped from the first day of term up to and including the drop
+deadline.
+
+R5.3 The drop deadline is later in the term than the add deadline.
+
+#### R6 — Repeating a course
+
+R6.1 A student may not register in a course they have already passed with a grade of
+**C or better**.
+
+R6.2 A student who has passed a course with D or D+ may register in it again to improve
+the grade.
+
+#### R7 — Duplicate registration
+
+R7.1 A student may not register in two sections of the same course.
+
+R7.2 A student may not register twice in the same section.
+
+### 4. Non-functional requirements
+
+N1 Every rejected registration must tell the student **which requirement was not met**,
+in language the student can act on.
+
+N2 The system must respond to any registration attempt within two seconds.
+
+N3 The system must operate without an internet connection.
+
+### 5. Notes for the development team
+
+The registration rules are applied in the order given above. The first rule that rejects an
+attempt ends it; the remaining rules are not evaluated.
+
+Students with a GPA of more than 3.00 have priority for waiting lists. Waiting lists are
+out of scope for this release, but the GPA threshold is recorded here for reference; the
+registration regulations state that the priority band is 3.00 and above.
+
+A student in the final term of study may register for up to 21 credit hours regardless of
+any other limit, so that graduation is not delayed.
+
+---
+
+*End of specification.*
+
+=== Public API of the classes under test (package registration) ===
+public class Course {
+    public final String code; public final String title; public final int creditHours;
+    public final List<String> prerequisites;
+    public Course(String code, String title, int creditHours, List<String> prerequisites)
+}
+public class Student {
+    public static final int DEGREE_CREDIT_HOURS = 134;
+    public final String id; public final String name; public final double gpa; public final int creditsCompleted;
+    public final Map<String, String> completedCourses;   // course code -> grade awarded, e.g. "IS1130" -> "B+"
+    public Student(String id, String name, double gpa, int creditsCompleted, Map<String, String> completedCourses)
+    public int creditsRemaining()
+    public boolean isGraduating()
+    public boolean isOnAcademicWarning()
+    public String gradeIn(String courseCode)              // null if the course is not on the record
+}
+public class MeetingTime {
+    public final String day;                               // SUN, MON, TUE, WED, THU
+    public final int startMinute; public final int endMinute;   // minutes since midnight
+    public MeetingTime(String day, int startMinute, int endMinute)
+    public static MeetingTime parse(String text)           // e.g. "MON 09:00-09:50"
+    public boolean overlaps(MeetingTime other)
+}
+public class Section {
+    public final String id; public final String courseCode; public final int capacity;
+    public final List<MeetingTime> meetings;
+    public Section(String id, String courseCode, int capacity, List<MeetingTime> meetings, int alreadyEnrolled)
+    public int enrolled()
+    public int seatsAvailable()
+    public boolean isFull()
+    public String timetable()
+}
+public class Term {
+    public final String name; public final LocalDate startDate; public final LocalDate addDeadline;
+    public final LocalDate dropDeadline;
+    public Term(String name, LocalDate startDate, LocalDate addDeadline, LocalDate dropDeadline)
+    public boolean isAddOpen(LocalDate today)
+    public boolean isDropOpen(LocalDate today)
+}
+public class RegistrationResult {
+    public final boolean success;
+    public final String ruleCode;   // "OK" on success; on rejection a code beginning with the rule number, e.g. "R4-..."
+    public final String message;    // the wording shown to the student
+}
+public class RegistrationRules {    // the registration rules as pure static functions
+    public static int maxCreditsFor(Student student)
+    public static boolean exceedsCreditLimit(int currentCredits, int addedCredits, int maxCredits)
+    public static boolean isPassingGrade(String grade)
+    public static boolean isCOrBetter(String grade)
+    public static boolean hasSatisfiedPrerequisites(Student student, Course course)
+    public static String missingPrerequisites(Student student, Course course)
+    public static boolean isRepeatBlocked(Student student, String courseCode)
+    public static boolean hasTimeConflict(List<MeetingTime> scheduled, List<MeetingTime> proposed)
+    public static Course findCourse(Map<String, Course> catalogue, String code)
+}
+public class Registry {             // holds the state and applies the rules in order
+    public final Map<String, Course> courses; public final Map<String, Section> sections;
+    public final Map<String, Student> students;
+    public Term term; public LocalDate today;
+    public Registry()
+    public List<String> sectionIdsFor(String studentId)
+    public List<Section> scheduleOf(String studentId)
+    public int currentCredits(String studentId)
+    public RegistrationResult register(String studentId, String sectionId)
+    public RegistrationResult drop(String studentId, String sectionId)
+}
+public class DataLoader {
+    public static Registry load(Path dataDirectory) throws IOException   // reads the four files below
+}
+
+=== Seed data (data/ folder) ===
+--- data/term.txt
+# NAME|START_DATE|ADD_DEADLINE|DROP_DEADLINE|TODAY
+First Semester 1448 (2026-27)|2026-08-23|2026-09-03|2026-11-12|2026-08-30
+--- data/courses.txt
+# CODE|TITLE|CREDIT_HOURS|PREREQUISITES (comma separated, - for none)
+CS1111|Computing Fundamentals and Ethics|3|-
+CS1140|Introduction to Computer Programming|4|CS1111
+CS1241|Object-Oriented Programming|4|CS1140
+CS1242|Data Structures|4|CS1241
+CS1322|Operating Systems|4|CS1242
+IS1130|Requirements Engineering|3|-
+IS1200|Management Competences|2|IS1130
+IS1235|System Analysis and Design|3|IS1130
+IS1220|Introduction to Databases|4|IS1130,CS1242
+IS1241|Principles of Project Management|3|IS1235
+IS1290|Business Communication|2|IS1200
+IS1310|Enterprise Architecture|3|IS1241
+IS1321|Databases Management Systems|4|IS1220
+IS1330|Fundamentals of Data Networks|4|CS1322
+IS1337|Application Development|3|IS1321
+IS1341|IT Infrastructure|3|CS1322
+IS1382|Strategy and Business Models|3|IS1310
+IS1460|E-Business|3|IS1337
+IS1480|Graduation Project 1|3|IS1241,IS1290,IS1337
+IS1489|Information Security|3|IS1330
+IS1372|Human Computer Interaction|3|IS1220
+IS1474|User Experience|3|IS1220
+IS1476|Software Quality and Experience|3|IS1241
+IS1478|Selected Topics in User Experience|3|IS1241
+--- data/sections.txt
+# SECTION_ID|COURSE_CODE|CAPACITY|MEETINGS (semicolon separated)|SEATS_ALREADY_TAKEN
+IS1476-01|IS1476|30|SUN 08:00-09:20;TUE 08:00-09:20|11
+IS1476-02|IS1476|30|MON 10:00-11:20;WED 10:00-11:20|29
+IS1474-01|IS1474|25|SUN 09:30-10:50;TUE 09:30-10:50|18
+IS1372-01|IS1372|25|MON 08:00-09:20;WED 08:00-09:20|9
+IS1478-01|IS1478|20|SUN 11:00-12:20;TUE 11:00-12:20|4
+IS1480-01|IS1480|20|MON 13:00-14:20;WED 13:00-14:20|12
+IS1460-01|IS1460|30|SUN 13:00-14:20;TUE 13:00-14:20|17
+IS1489-01|IS1489|30|MON 09:30-10:50;WED 09:30-10:50|21
+IS1382-01|IS1382|30|SUN 10:00-10:50;TUE 10:00-10:50;THU 10:00-10:50|14
+IS1341-01|IS1341|30|SUN 10:50-11:40;TUE 10:50-11:40;THU 10:50-11:40|8
+IS1337-01|IS1337|25|MON 11:00-12:20;WED 11:00-12:20|20
+IS1321-01|IS1321|25|SUN 14:30-16:20;TUE 14:30-15:20|13
+IS1220-01|IS1220|30|MON 14:30-16:20;WED 14:30-15:20|16
+IS1330-01|IS1330|30|THU 08:00-11:20|10
+IS1478-02|IS1478|20|MON 13:00-14:20;WED 13:00-14:20|2
+--- data/students.txt
+# ID|NAME|GPA|CREDITS_COMPLETED|COMPLETED_COURSES (code:grade, - for none)
+440101|Nawaf Al-Harbi|3.42|119|CS1111:A,CS1140:B+,CS1241:B,CS1242:C+,CS1322:C,IS1130:A,IS1200:B,IS1235:A-,IS1220:B,IS1241:B+,IS1290:A,IS1310:B,IS1321:B,IS1330:C,IS1337:B,IS1341:C+,IS1382:B
+440102|Sara Al-Dosari|3.05|92|CS1111:A,CS1140:A,CS1241:B+,CS1242:B,CS1322:B,IS1130:A,IS1200:A,IS1235:B+,IS1220:A,IS1241:A,IS1290:B,IS1310:B+,IS1321:A,IS1330:B
+440103|Turki Al-Otaibi|1.85|78|CS1111:C,CS1140:D,CS1241:D,CS1242:C,IS1130:C,IS1200:D,IS1235:C,IS1241:D,IS1290:C,CS1322:D
+440104|Reem Al-Qahtani|3.71|84|CS1111:A,CS1140:A,CS1241:A,CS1242:A,IS1130:A,IS1200:A,IS1235:A,IS1241:A,IS1290:A,CS1322:B+
+440105|Abdullah Al-Ghamdi|2.64|71|CS1111:B,CS1140:C,CS1241:C,IS1130:B,IS1200:C,IS1235:C+,IS1241:C
+440106|Lama Al-Shammari|2.98|110|CS1111:B,CS1140:B,CS1241:B,CS1242:B,CS1322:C,IS1130:B,IS1200:B,IS1235:B,IS1220:C+,IS1241:B,IS1290:B,IS1310:C,IS1321:C,IS1330:C,IS1337:C,IS1341:C

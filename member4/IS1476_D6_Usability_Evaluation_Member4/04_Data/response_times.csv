@@ -1,0 +1,91 @@
+student,section,outcome,notice_text,seats_free_before,seats_free_after,ms_click_to_result
+440101,IS1476-01,ok,Registered in IS1476-01 (IS1476).,19 of 30,18 of 30,115.8
+440101,IS1476-02,error,Registration failed.,1 of 30,1 of 30,151.7
+440101,IS1474-01,ok,Registered in IS1474-01 (IS1474).,7 of 25,6 of 25,116.0
+440101,IS1372-01,ok,Registered in IS1372-01 (IS1372).,16 of 25,15 of 25,152.5
+440101,IS1478-01,ok,Registered in IS1478-01 (IS1478).,16 of 20,15 of 20,146.9
+440101,IS1480-01,ok,Registered in IS1480-01 (IS1480).,8 of 20,7 of 20,116.1
+440101,IS1460-01,ok,Registered in IS1460-01 (IS1460).,13 of 30,12 of 30,134.2
+440101,IS1489-01,error,Registration failed.,9 of 30,8 of 30,162.1
+440101,IS1382-01,error,Registration failed.,16 of 30,16 of 30,158.3
+440101,IS1341-01,error,Registration failed.,22 of 30,21 of 30,124.9
+440101,IS1337-01,error,Registration failed.,5 of 25,5 of 25,141.2
+440101,IS1321-01,error,Registration failed.,12 of 25,12 of 25,129.2
+440101,IS1220-01,error,Registration failed.,14 of 30,14 of 30,137.7
+440101,IS1330-01,error,Registration failed.,20 of 30,20 of 30,177.8
+440101,IS1478-02,error,Registration failed.,18 of 20,18 of 20,129.0
+440102,IS1476-01,ok,Registered in IS1476-01 (IS1476).,18 of 30,17 of 30,127.7
+440102,IS1476-02,error,Registration failed.,1 of 30,1 of 30,136.2
+440102,IS1474-01,ok,Registered in IS1474-01 (IS1474).,6 of 25,5 of 25,133.5
+440102,IS1372-01,ok,Registered in IS1372-01 (IS1372).,15 of 25,14 of 25,133.1
+440102,IS1478-01,ok,Registered in IS1478-01 (IS1478).,15 of 20,14 of 20,137.4
+440102,IS1480-01,ok,Registered in IS1480-01 (IS1480).,7 of 20,6 of 20,132.1
+440102,IS1460-01,error,Registration failed.,12 of 30,12 of 30,142.6
+440102,IS1489-01,error,Registration failed.,8 of 30,7 of 30,148.7
+440102,IS1382-01,error,Registration failed.,16 of 30,15 of 30,119.0
+440102,IS1341-01,error,Registration failed.,21 of 30,20 of 30,140.3
+440102,IS1337-01,error,Registration failed.,5 of 25,4 of 25,144.5
+440102,IS1321-01,error,Registration failed.,12 of 25,12 of 25,137.0
+440102,IS1220-01,error,Registration failed.,14 of 30,14 of 30,157.2
+440102,IS1330-01,error,Registration failed.,20 of 30,20 of 30,121.0
+440102,IS1478-02,error,Registration failed.,18 of 20,18 of 20,120.4
+440103,IS1476-01,ok,Registered in IS1476-01 (IS1476).,17 of 30,16 of 30,132.3
+440103,IS1476-02,error,Registration failed.,1 of 30,1 of 30,133.5
+440103,IS1474-01,error,Registration failed.,5 of 25,5 of 25,135.0
+440103,IS1372-01,error,Registration failed.,14 of 25,14 of 25,192.9
+440103,IS1478-01,ok,Registered in IS1478-01 (IS1478).,14 of 20,13 of 20,131.4
+440103,IS1480-01,ok,Registered in IS1480-01 (IS1480).,6 of 20,5 of 20,137.2
+440103,IS1460-01,error,Registration failed.,12 of 30,12 of 30,135.5
+440103,IS1489-01,error,Registration failed.,7 of 30,7 of 30,137.7
+440103,IS1382-01,error,Registration failed.,15 of 30,15 of 30,141.5
+440103,IS1341-01,error,Registration failed.,20 of 30,19 of 30,149.1
+440103,IS1337-01,error,Registration failed.,4 of 25,4 of 25,140.8
+440103,IS1321-01,error,Registration failed.,12 of 25,12 of 25,133.7
+440103,IS1220-01,error,Registration failed.,14 of 30,13 of 30,131.7
+440103,IS1330-01,error,Registration failed.,20 of 30,19 of 30,132.9
+440103,IS1478-02,error,Registration failed.,18 of 20,18 of 20,139.8
+440104,IS1476-01,ok,Registered in IS1476-01 (IS1476).,16 of 30,15 of 30,124.5
+440104,IS1476-02,error,Registration failed.,1 of 30,1 of 30,134.2
+440104,IS1474-01,error,Registration failed.,5 of 25,5 of 25,118.2
+440104,IS1372-01,error,Registration failed.,14 of 25,14 of 25,141.4
+440104,IS1478-01,ok,Registered in IS1478-01 (IS1478).,13 of 20,12 of 20,142.7
+440104,IS1480-01,ok,Registered in IS1480-01 (IS1480).,5 of 20,4 of 20,118.5
+440104,IS1460-01,error,Registration failed.,12 of 30,12 of 30,140.5
+440104,IS1489-01,error,Registration failed.,7 of 30,7 of 30,132.9
+440104,IS1382-01,error,Registration failed.,15 of 30,15 of 30,131.8
+440104,IS1341-01,error,Registration failed.,19 of 30,18 of 30,141.3
+440104,IS1337-01,error,Registration failed.,4 of 25,4 of 25,154.1
+440104,IS1321-01,error,Registration failed.,12 of 25,12 of 25,147.9
+440104,IS1220-01,ok,Registered in IS1220-01 (IS1220).,13 of 30,12 of 30,142.9
+440104,IS1330-01,ok,Registered in IS1330-01 (IS1330).,19 of 30,18 of 30,132.0
+440104,IS1478-02,error,Registration failed.,18 of 20,18 of 20,120.5
+440105,IS1476-01,ok,Registered in IS1476-01 (IS1476).,15 of 30,14 of 30,132.7
+440105,IS1476-02,error,Registration failed.,1 of 30,1 of 30,140.9
+440105,IS1474-01,error,Registration failed.,5 of 25,5 of 25,124.9
+440105,IS1372-01,error,Registration failed.,14 of 25,14 of 25,139.9
+440105,IS1478-01,ok,Registered in IS1478-01 (IS1478).,12 of 20,11 of 20,135.9
+440105,IS1480-01,ok,Registered in IS1480-01 (IS1480).,4 of 20,3 of 20,136.6
+440105,IS1460-01,error,Registration failed.,12 of 30,12 of 30,140.6
+440105,IS1489-01,error,Registration failed.,7 of 30,7 of 30,153.6
+440105,IS1382-01,error,Registration failed.,15 of 30,15 of 30,137.6
+440105,IS1341-01,error,Registration failed.,18 of 30,18 of 30,134.2
+440105,IS1337-01,error,Registration failed.,4 of 25,4 of 25,148.3
+440105,IS1321-01,error,Registration failed.,12 of 25,12 of 25,134.2
+440105,IS1220-01,ok,Registered in IS1220-01 (IS1220).,12 of 30,11 of 30,132.7
+440105,IS1330-01,error,Registration failed.,18 of 30,18 of 30,141.7
+440105,IS1478-02,error,Registration failed.,18 of 20,18 of 20,139.2
+440106,IS1476-01,ok,Registered in IS1476-01 (IS1476).,14 of 30,13 of 30,130.8
+440106,IS1476-02,error,Registration failed.,1 of 30,1 of 30,146.3
+440106,IS1474-01,ok,Registered in IS1474-01 (IS1474).,5 of 25,4 of 25,132.3
+440106,IS1372-01,ok,Registered in IS1372-01 (IS1372).,14 of 25,13 of 25,146.8
+440106,IS1478-01,ok,Registered in IS1478-01 (IS1478).,11 of 20,10 of 20,153.3
+440106,IS1480-01,ok,Registered in IS1480-01 (IS1480).,3 of 20,2 of 20,141.4
+440106,IS1460-01,error,Registration failed.,12 of 30,11 of 30,133.0
+440106,IS1489-01,error,Registration failed.,7 of 30,6 of 30,134.0
+440106,IS1382-01,error,Registration failed.,15 of 30,14 of 30,130.2
+440106,IS1341-01,error,Registration failed.,18 of 30,18 of 30,142.6
+440106,IS1337-01,error,Registration failed.,4 of 25,4 of 25,138.5
+440106,IS1321-01,error,Registration failed.,12 of 25,12 of 25,143.5
+440106,IS1220-01,error,Registration failed.,11 of 30,10 of 30,145.9
+440106,IS1330-01,error,Registration failed.,18 of 30,18 of 30,150.9
+440106,IS1478-02,error,Registration failed.,18 of 20,18 of 20,144.2

@@ -1,0 +1,2071 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="JUnit Jupiter" tests="122" skipped="0" failures="30" errors="0" time="0.401" hostname="vm" timestamp="2026-12-05T02:54:43">
+<properties>
+<property name="file.encoding" value="UTF-8"/>
+<property name="file.separator" value="/"/>
+<property name="http.nonProxyHosts" value="localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local"/>
+<property name="https.proxyHost" value="127.0.0.1"/>
+<property name="https.proxyPort" value="35511"/>
+<property name="java.class.path" value="junit-platform-console-standalone.jar"/>
+<property name="java.class.version" value="65.0"/>
+<property name="java.home" value="/usr/lib/jvm/java-21-openjdk-amd64"/>
+<property name="java.io.tmpdir" value="/tmp"/>
+<property name="java.library.path" value="/usr/java/packages/lib:/usr/lib/x86_64-linux-gnu/jni:/lib/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu:/usr/lib/jni:/lib:/usr/lib"/>
+<property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+<property name="java.runtime.version" value="21.0.13.1+2-1-24.04.1-Ubuntu"/>
+<property name="java.specification.name" value="Java Platform API Specification"/>
+<property name="java.specification.vendor" value="Oracle Corporation"/>
+<property name="java.specification.version" value="21"/>
+<property name="java.vendor" value="Ubuntu"/>
+<property name="java.vendor.url" value="https://ubuntu.com/"/>
+<property name="java.vendor.url.bug" value="https://bugs.launchpad.net/ubuntu/+source/openjdk-21"/>
+<property name="java.version" value="21.0.13.1"/>
+<property name="java.version.date" value="2026-11-17"/>
+<property name="java.vm.compressedOopsMode" value="32-bit"/>
+<property name="java.vm.info" value="mixed mode, sharing"/>
+<property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+<property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+<property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+<property name="java.vm.specification.version" value="21"/>
+<property name="java.vm.vendor" value="Ubuntu"/>
+<property name="java.vm.version" value="21.0.13.1+2-1-24.04.1-Ubuntu"/>
+<property name="javax.net.ssl.trustStore" value="/etc/ssl/certs/java/cacerts"/>
+<property name="javax.net.ssl.trustStoreType" value="JKS"/>
+<property name="jdk.debug" value="release"/>
+<property name="jdk.http.auth.proxying.disabledSchemes" value=""/>
+<property name="jdk.http.auth.tunneling.disabledSchemes" value=""/>
+<property name="line.separator" value="
+"/>
+<property name="native.encoding" value="ANSI_X3.4-1968"/>
+<property name="os.arch" value="amd64"/>
+<property name="os.name" value="Linux"/>
+<property name="os.version" value="6.18.44-fc-v1252"/>
+<property name="path.separator" value=":"/>
+<property name="stderr.encoding" value="ANSI_X3.4-1968"/>
+<property name="stdout.encoding" value="ANSI_X3.4-1968"/>
+<property name="sun.arch.data.model" value="64"/>
+<property name="sun.boot.library.path" value="/usr/lib/jvm/java-21-openjdk-amd64/lib"/>
+<property name="sun.cpu.endian" value="little"/>
+<property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+<property name="sun.java.command" value="junit-platform-console-standalone.jar execute --disable-banner --disable-ansi-colors --details-theme=ascii --class-path build/ai/app:build/ai/tests --select-package aigen --reports-dir ai-comparison/reports"/>
+<property name="sun.java.launcher" value="SUN_STANDARD"/>
+<property name="sun.jnu.encoding" value="ANSI_X3.4-1968"/>
+<property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+<property name="user.country" value="US"/>
+<property name="user.dir" value="/home/claude/proj/srs"/>
+<property name="user.home" value="/root"/>
+<property name="user.language" value="en"/>
+<property name="user.name" value="root"/>
+<property name="user.timezone" value="Asia/Riyadh"/>
+</properties>
+<testcase name="r4_2_severalSlots_onlyTouchingOrOtherDays_noConflict()" classname="aigen.AiGeneratedR2R4Test" time="0.002">
+<failure message="expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:31)
+	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:231)
+	at aigen.AiGeneratedR2R4Test.r4_2_severalSlots_onlyTouchingOrOtherDays_noConflict(AiGeneratedR2R4Test.java:530)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[method:r4_2_severalSlots_onlyTouchingOrOtherDays_noConflict()]
+display-name: R4.2 - several slots that only touch end-to-start or meet on other days are not a conflict
+]]></system-out>
+</testcase>
+<testcase name="r4_register_touchingBoundary_isAccepted(String, String, String)[1]" classname="aigen.AiGeneratedR2R4Test" time="0.024">
+<failure message="440102 -&gt; IS1474-01 at SUN 08:40-10:00 (ends at the exact minute IS1382-01 begins): expected success but was rejected with R4-TIME-CONFLICT - Section IS1474-01 (SUN 08:40-10:00) clashes with a section already on your schedule. ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 440102 -> IS1474-01 at SUN 08:40-10:00 (ends at the exact minute IS1382-01 begins): expected success but was rejected with R4-TIME-CONFLICT - Section IS1474-01 (SUN 08:40-10:00) clashes with a section already on your schedule. ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:42)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:191)
+	at aigen.AiGeneratedR2R4Test.assertAccepted(AiGeneratedR2R4Test.java:128)
+	at aigen.AiGeneratedR2R4Test.r4_register_touchingBoundary_isAccepted(AiGeneratedR2R4Test.java:613)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_register_touchingBoundary_isAccepted(java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#1]
+display-name: [1] IS1382-01 on schedule, IS1474-01 retimed to SUN 08:40-10:00 -> accepted (ends at the exact minute IS1382-01 begins)
+]]></system-out>
+</testcase>
+<testcase name="r4_hasTimeConflict_singleSlots(String, String, String, boolean, String)[1]" classname="aigen.AiGeneratedR2R4Test" time="0">
+<failure message="ends at the exact minute the scheduled slot begins - touching is not a conflict ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: ends at the exact minute the scheduled slot begins - touching is not a conflict ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at aigen.AiGeneratedR2R4Test.r4_hasTimeConflict_singleSlots(AiGeneratedR2R4Test.java:489)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_hasTimeConflict_singleSlots(java.lang.String, java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#1]
+display-name: [1] MON 08:40-10:00 vs MON 10:00-11:20 -> conflict = false (ends at the exact minute the scheduled slot begins - touching is not a conflict)
+]]></system-out>
+</testcase>
+<testcase name="r4_hasTimeConflict_singleSlots(String, String, String, boolean, String)[2]" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_hasTimeConflict_singleSlots(java.lang.String, java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#2]
+display-name: [2] MON 08:41-10:01 vs MON 10:00-11:20 -> conflict = true (overlaps the start of the scheduled slot by one minute)
+]]></system-out>
+</testcase>
+<testcase name="r4_hasTimeConflict_singleSlots(String, String, String, boolean, String)[3]" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_hasTimeConflict_singleSlots(java.lang.String, java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#3]
+display-name: [3] MON 08:39-09:59 vs MON 10:00-11:20 -> conflict = false (ends one minute before the scheduled slot begins)
+]]></system-out>
+</testcase>
+<testcase name="r4_hasTimeConflict_singleSlots(String, String, String, boolean, String)[4]" classname="aigen.AiGeneratedR2R4Test" time="0.001">
+<failure message="begins at the exact minute the scheduled slot ends - touching is not a conflict ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: begins at the exact minute the scheduled slot ends - touching is not a conflict ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at aigen.AiGeneratedR2R4Test.r4_hasTimeConflict_singleSlots(AiGeneratedR2R4Test.java:489)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_hasTimeConflict_singleSlots(java.lang.String, java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#4]
+display-name: [4] MON 11:20-12:40 vs MON 10:00-11:20 -> conflict = false (begins at the exact minute the scheduled slot ends - touching is not a conflict)
+]]></system-out>
+</testcase>
+<testcase name="r2_register_oneOfTwoMissing_isRejected()" classname="aigen.AiGeneratedR2R4Test" time="0.001">
+<failure message="440105 -&gt; IS1220-01: expected rejection by R2 but the registration succeeded ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 440105 -> IS1220-01: expected rejection by R2 but the registration succeeded ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:42)
+	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:247)
+	at aigen.AiGeneratedR2R4Test.assertRejectedBy(AiGeneratedR2R4Test.java:135)
+	at aigen.AiGeneratedR2R4Test.r2_register_oneOfTwoMissing_isRejected(AiGeneratedR2R4Test.java:374)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[method:r2_register_oneOfTwoMissing_isRejected()]
+display-name: R2.1 via Registry.register - 440105 is rejected from IS1220-01 with R2: IS1130 passed but the second prerequisite CS1242 is missing
+]]></system-out>
+</testcase>
+<testcase name="r4_2_meetingTimeOverlaps(String, String, String, boolean, String)[11]" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_2_meetingTimeOverlaps(java.lang.String, java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#11]
+display-name: [11] MON 10:50-11:20 vs MON 10:00-11:20 -> overlaps = true (same end time and starts later)
+]]></system-out>
+</testcase>
+<testcase name="r4_2_meetingTimeOverlaps(String, String, String, boolean, String)[10]" classname="aigen.AiGeneratedR2R4Test" time="0.002">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_2_meetingTimeOverlaps(java.lang.String, java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#10]
+display-name: [10] MON 10:00-10:30 vs MON 10:00-11:20 -> overlaps = true (same start time and ends earlier)
+]]></system-out>
+</testcase>
+<testcase name="r4_2_meetingTimeOverlaps(String, String, String, boolean, String)[13]" classname="aigen.AiGeneratedR2R4Test" time="0.001">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_2_meetingTimeOverlaps(java.lang.String, java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#13]
+display-name: [13] WED 10:30-11:00 vs MON 10:00-11:20 -> overlaps = false (would lie inside the slot but is on a different day)
+]]></system-out>
+</testcase>
+<testcase name="r4_2_meetingTimeOverlaps(String, String, String, boolean, String)[12]" classname="aigen.AiGeneratedR2R4Test" time="0.001">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_2_meetingTimeOverlaps(java.lang.String, java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#12]
+display-name: [12] TUE 10:00-11:20 vs MON 10:00-11:20 -> overlaps = false (identical times on a different day)
+]]></system-out>
+</testcase>
+<testcase name="r2_1_missingPrerequisites_namesOnlyTheMissingOne()" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[method:r2_1_missingPrerequisites_namesOnlyTheMissingOne()]
+display-name: R2.1 - missingPrerequisites names the prerequisite that is not on record and not the one that is completed
+]]></system-out>
+</testcase>
+<testcase name="r4_register_conflict_isRejected(String, String, String, String)[1]" classname="aigen.AiGeneratedR2R4Test" time="0.008">
+<failure message="a rejected attempt must not take a seat in IS1474-01 ==&gt; expected: &lt;18&gt; but was: &lt;19&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: a rejected attempt must not take a seat in IS1474-01 ==> expected: <18> but was: <19>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+	at aigen.AiGeneratedR2R4Test.assertNothingChanged(AiGeneratedR2R4Test.java:146)
+	at aigen.AiGeneratedR2R4Test.r4_register_conflict_isRejected(AiGeneratedR2R4Test.java:598)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_register_conflict_isRejected(java.lang.String, java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#1]
+display-name: [1] 440102: IS1382-01 then IS1474-01 -> rejected with R4 (IS1474 09:30-10:50 contains IS1382 10:00-10:50 on SUN TUE)
+]]></system-out>
+</testcase>
+<testcase name="r4_register_conflict_isRejected(String, String, String, String)[2]" classname="aigen.AiGeneratedR2R4Test" time="0.002">
+<failure message="a rejected attempt must not take a seat in IS1341-01 ==&gt; expected: &lt;8&gt; but was: &lt;9&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: a rejected attempt must not take a seat in IS1341-01 ==> expected: <8> but was: <9>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+	at aigen.AiGeneratedR2R4Test.assertNothingChanged(AiGeneratedR2R4Test.java:146)
+	at aigen.AiGeneratedR2R4Test.r4_register_conflict_isRejected(AiGeneratedR2R4Test.java:598)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_register_conflict_isRejected(java.lang.String, java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#2]
+display-name: [2] 440104: IS1330-01 then IS1341-01 -> rejected with R4 (THU 10:50-11:40 overlaps THU 08:00-11:20 - clash on one day only)
+]]></system-out>
+</testcase>
+<testcase name="r4_hasTimeConflict_singleSlots(String, String, String, boolean, String)[5]" classname="aigen.AiGeneratedR2R4Test" time="0.001">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_hasTimeConflict_singleSlots(java.lang.String, java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#5]
+display-name: [5] MON 11:19-12:39 vs MON 10:00-11:20 -> conflict = true (overlaps the end of the scheduled slot by one minute)
+]]></system-out>
+</testcase>
+<testcase name="r4_hasTimeConflict_singleSlots(String, String, String, boolean, String)[6]" classname="aigen.AiGeneratedR2R4Test" time="0.001">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_hasTimeConflict_singleSlots(java.lang.String, java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#6]
+display-name: [6] MON 11:21-12:41 vs MON 10:00-11:20 -> conflict = false (begins one minute after the scheduled slot ends)
+]]></system-out>
+</testcase>
+<testcase name="r4_hasTimeConflict_singleSlots(String, String, String, boolean, String)[7]" classname="aigen.AiGeneratedR2R4Test" time="0.001">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_hasTimeConflict_singleSlots(java.lang.String, java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#7]
+display-name: [7] MON 10:00-11:20 vs MON 10:00-11:20 -> conflict = true (identical times on the same day)
+]]></system-out>
+</testcase>
+<testcase name="r4_register_touchingBoundary_isAccepted(String, String, String)[2]" classname="aigen.AiGeneratedR2R4Test" time="0.005">
+<failure message="440102 -&gt; IS1474-01 at SUN 10:50-12:10 (begins at the exact minute IS1382-01 ends): expected success but was rejected with R4-TIME-CONFLICT - Section IS1474-01 (SUN 10:50-12:10) clashes with a section already on your schedule. ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 440102 -> IS1474-01 at SUN 10:50-12:10 (begins at the exact minute IS1382-01 ends): expected success but was rejected with R4-TIME-CONFLICT - Section IS1474-01 (SUN 10:50-12:10) clashes with a section already on your schedule. ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:42)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:191)
+	at aigen.AiGeneratedR2R4Test.assertAccepted(AiGeneratedR2R4Test.java:128)
+	at aigen.AiGeneratedR2R4Test.r4_register_touchingBoundary_isAccepted(AiGeneratedR2R4Test.java:613)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_register_touchingBoundary_isAccepted(java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#2]
+display-name: [2] IS1382-01 on schedule, IS1474-01 retimed to SUN 10:50-12:10 -> accepted (begins at the exact minute IS1382-01 ends)
+]]></system-out>
+</testcase>
+<testcase name="r4_hasTimeConflict_singleSlots(String, String, String, boolean, String)[8]" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_hasTimeConflict_singleSlots(java.lang.String, java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#8]
+display-name: [8] MON 10:30-11:00 vs MON 10:00-11:20 -> conflict = true (lies wholly inside the scheduled slot)
+]]></system-out>
+</testcase>
+<testcase name="r4_register_conflict_isRejected(String, String, String, String)[3]" classname="aigen.AiGeneratedR2R4Test" time="0.002">
+<failure message="a rejected attempt must not take a seat in IS1478-01 ==&gt; expected: &lt;4&gt; but was: &lt;5&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: a rejected attempt must not take a seat in IS1478-01 ==> expected: <4> but was: <5>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+	at aigen.AiGeneratedR2R4Test.assertNothingChanged(AiGeneratedR2R4Test.java:146)
+	at aigen.AiGeneratedR2R4Test.r4_register_conflict_isRejected(AiGeneratedR2R4Test.java:598)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_register_conflict_isRejected(java.lang.String, java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#3]
+display-name: [3] 440104: IS1341-01 then IS1478-01 -> rejected with R4 (SUN TUE 11:00-12:20 overlaps 10:50-11:40)
+]]></system-out>
+</testcase>
+<testcase name="r4_hasTimeConflict_singleSlots(String, String, String, boolean, String)[9]" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_hasTimeConflict_singleSlots(java.lang.String, java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#9]
+display-name: [9] MON 09:00-12:00 vs MON 10:00-11:20 -> conflict = true (wholly contains the scheduled slot)
+]]></system-out>
+</testcase>
+<testcase name="r4_register_conflict_isRejected(String, String, String, String)[4]" classname="aigen.AiGeneratedR2R4Test" time="0.001">
+<failure message="a rejected attempt must not take a seat in IS1478-02 ==&gt; expected: &lt;2&gt; but was: &lt;3&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: a rejected attempt must not take a seat in IS1478-02 ==> expected: <2> but was: <3>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+	at aigen.AiGeneratedR2R4Test.assertNothingChanged(AiGeneratedR2R4Test.java:146)
+	at aigen.AiGeneratedR2R4Test.r4_register_conflict_isRejected(AiGeneratedR2R4Test.java:598)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_register_conflict_isRejected(java.lang.String, java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#4]
+display-name: [4] 440101: IS1480-01 then IS1478-02 -> rejected with R4 (identical times on MON WED 13:00-14:20)
+]]></system-out>
+</testcase>
+<testcase name="r2_1_prerequisiteNotOnRecord_notSatisfied()" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[method:r2_1_prerequisiteNotOnRecord_notSatisfied()]
+display-name: R2.1 - single prerequisite not on the record is not satisfied (invalid partition: not completed)
+]]></system-out>
+</testcase>
+<testcase name="r4_2_meetingTimeOverlaps(String, String, String, boolean, String)[2]" classname="aigen.AiGeneratedR2R4Test" time="0.001">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_2_meetingTimeOverlaps(java.lang.String, java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#2]
+display-name: [2] MON 08:41-10:01 vs MON 10:00-11:20 -> overlaps = true (overlaps the start of the scheduled slot by one minute)
+]]></system-out>
+</testcase>
+<testcase name="r4_2_meetingTimeOverlaps(String, String, String, boolean, String)[1]" classname="aigen.AiGeneratedR2R4Test" time="0.007">
+<failure message="ends at the exact minute the scheduled slot begins - touching is not a conflict (2 failures)
+	org.opentest4j.AssertionFailedError: proposed.overlaps(scheduled) ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;
+	org.opentest4j.AssertionFailedError: scheduled.overlaps(proposed) ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.MultipleFailuresError"><![CDATA[org.opentest4j.MultipleFailuresError: ends at the exact minute the scheduled slot begins - touching is not a conflict (2 failures)
+	org.opentest4j.AssertionFailedError: proposed.overlaps(scheduled) ==> expected: <false> but was: <true>
+	org.opentest4j.AssertionFailedError: scheduled.overlaps(proposed) ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:80)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:44)
+	at org.junit.jupiter.api.Assertions.assertAll(Assertions.java:2961)
+	at aigen.AiGeneratedR2R4Test.r4_2_meetingTimeOverlaps(AiGeneratedR2R4Test.java:478)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	Suppressed: org.opentest4j.AssertionFailedError: proposed.overlaps(scheduled) ==> expected: <false> but was: <true>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+		at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+		at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+		at aigen.AiGeneratedR2R4Test.lambda$r4_2_meetingTimeOverlaps$8(AiGeneratedR2R4Test.java:479)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:682)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 48 more
+	Suppressed: org.opentest4j.AssertionFailedError: scheduled.overlaps(proposed) ==> expected: <false> but was: <true>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+		at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+		at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+		at aigen.AiGeneratedR2R4Test.lambda$r4_2_meetingTimeOverlaps$9(AiGeneratedR2R4Test.java:480)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:682)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 48 more
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_2_meetingTimeOverlaps(java.lang.String, java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#1]
+display-name: [1] MON 08:40-10:00 vs MON 10:00-11:20 -> overlaps = false (ends at the exact minute the scheduled slot begins - touching is not a conflict)
+]]></system-out>
+</testcase>
+<testcase name="r4_2_meetingTimeOverlaps(String, String, String, boolean, String)[4]" classname="aigen.AiGeneratedR2R4Test" time="0.002">
+<failure message="begins at the exact minute the scheduled slot ends - touching is not a conflict (2 failures)
+	org.opentest4j.AssertionFailedError: proposed.overlaps(scheduled) ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;
+	org.opentest4j.AssertionFailedError: scheduled.overlaps(proposed) ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.MultipleFailuresError"><![CDATA[org.opentest4j.MultipleFailuresError: begins at the exact minute the scheduled slot ends - touching is not a conflict (2 failures)
+	org.opentest4j.AssertionFailedError: proposed.overlaps(scheduled) ==> expected: <false> but was: <true>
+	org.opentest4j.AssertionFailedError: scheduled.overlaps(proposed) ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:80)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:44)
+	at org.junit.jupiter.api.Assertions.assertAll(Assertions.java:2961)
+	at aigen.AiGeneratedR2R4Test.r4_2_meetingTimeOverlaps(AiGeneratedR2R4Test.java:478)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	Suppressed: org.opentest4j.AssertionFailedError: proposed.overlaps(scheduled) ==> expected: <false> but was: <true>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+		at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+		at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+		at aigen.AiGeneratedR2R4Test.lambda$r4_2_meetingTimeOverlaps$8(AiGeneratedR2R4Test.java:479)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:682)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 48 more
+	Suppressed: org.opentest4j.AssertionFailedError: scheduled.overlaps(proposed) ==> expected: <false> but was: <true>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+		at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+		at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+		at aigen.AiGeneratedR2R4Test.lambda$r4_2_meetingTimeOverlaps$9(AiGeneratedR2R4Test.java:480)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:682)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 48 more
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_2_meetingTimeOverlaps(java.lang.String, java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#4]
+display-name: [4] MON 11:20-12:40 vs MON 10:00-11:20 -> overlaps = false (begins at the exact minute the scheduled slot ends - touching is not a conflict)
+]]></system-out>
+</testcase>
+<testcase name="r4_2_meetingTimeOverlaps(String, String, String, boolean, String)[3]" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_2_meetingTimeOverlaps(java.lang.String, java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#3]
+display-name: [3] MON 08:39-09:59 vs MON 10:00-11:20 -> overlaps = false (ends one minute before the scheduled slot begins)
+]]></system-out>
+</testcase>
+<testcase name="r4_hasTimeConflict_singleSlots(String, String, String, boolean, String)[11]" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_hasTimeConflict_singleSlots(java.lang.String, java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#11]
+display-name: [11] MON 10:50-11:20 vs MON 10:00-11:20 -> conflict = true (same end time and starts later)
+]]></system-out>
+</testcase>
+<testcase name="r2_singlePrerequisite_byGrade(String, boolean)[4]" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r2_singlePrerequisite_byGrade(java.lang.String, boolean)]/[test-template-invocation:#4]
+display-name: [4] IS1241 graded D -> satisfied = true
+]]></system-out>
+</testcase>
+<testcase name="r4_hasTimeConflict_singleSlots(String, String, String, boolean, String)[10]" classname="aigen.AiGeneratedR2R4Test" time="0.002">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_hasTimeConflict_singleSlots(java.lang.String, java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#10]
+display-name: [10] MON 10:00-10:30 vs MON 10:00-11:20 -> conflict = true (same start time and ends earlier)
+]]></system-out>
+</testcase>
+<testcase name="r2_singlePrerequisite_byGrade(String, boolean)[5]" classname="aigen.AiGeneratedR2R4Test" time="0.001">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r2_singlePrerequisite_byGrade(java.lang.String, boolean)]/[test-template-invocation:#5]
+display-name: [5] IS1241 graded F -> satisfied = false
+]]></system-out>
+</testcase>
+<testcase name="r2_seedData_hasSatisfiedPrerequisites(String, String, boolean, String)[1]" classname="aigen.AiGeneratedR2R4Test" time="0.003">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r2_seedData_hasSatisfiedPrerequisites(java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#1]
+display-name: [1] student 440103 and course IS1476 -> satisfied = true (IS1241 passed with D)
+]]></system-out>
+</testcase>
+<testcase name="r4_hasTimeConflict_singleSlots(String, String, String, boolean, String)[13]" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_hasTimeConflict_singleSlots(java.lang.String, java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#13]
+display-name: [13] WED 10:30-11:00 vs MON 10:00-11:20 -> conflict = false (would lie inside the slot but is on a different day)
+]]></system-out>
+</testcase>
+<testcase name="r4_hasTimeConflict_singleSlots(String, String, String, boolean, String)[12]" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_hasTimeConflict_singleSlots(java.lang.String, java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#12]
+display-name: [12] TUE 10:00-11:20 vs MON 10:00-11:20 -> conflict = false (identical times on a different day)
+]]></system-out>
+</testcase>
+<testcase name="r2_seedData_hasSatisfiedPrerequisites(String, String, boolean, String)[3]" classname="aigen.AiGeneratedR2R4Test" time="0.003">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r2_seedData_hasSatisfiedPrerequisites(java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#3]
+display-name: [3] student 440103 and course IS1310 -> satisfied = true (IS1241 passed with D)
+]]></system-out>
+</testcase>
+<testcase name="r2_seedData_hasSatisfiedPrerequisites(String, String, boolean, String)[2]" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r2_seedData_hasSatisfiedPrerequisites(java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#2]
+display-name: [2] student 440103 and course IS1341 -> satisfied = true (CS1322 passed with D)
+]]></system-out>
+</testcase>
+<testcase name="r2_singlePrerequisite_byGrade(String, boolean)[1]" classname="aigen.AiGeneratedR2R4Test" time="0.003">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r2_singlePrerequisite_byGrade(java.lang.String, boolean)]/[test-template-invocation:#1]
+display-name: [1] IS1241 graded A -> satisfied = true
+]]></system-out>
+</testcase>
+<testcase name="r2_seedData_hasSatisfiedPrerequisites(String, String, boolean, String)[5]" classname="aigen.AiGeneratedR2R4Test" time="0.001">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r2_seedData_hasSatisfiedPrerequisites(java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#5]
+display-name: [5] student 440103 and course IS1474 -> satisfied = false (IS1220 not on record)
+]]></system-out>
+</testcase>
+<testcase name="r2_singlePrerequisite_byGrade(String, boolean)[2]" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r2_singlePrerequisite_byGrade(java.lang.String, boolean)]/[test-template-invocation:#2]
+display-name: [2] IS1241 graded C -> satisfied = true
+]]></system-out>
+</testcase>
+<testcase name="r2_seedData_hasSatisfiedPrerequisites(String, String, boolean, String)[4]" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r2_seedData_hasSatisfiedPrerequisites(java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#4]
+display-name: [4] student 440103 and course IS1220 -> satisfied = true (IS1130 and CS1242 both passed with C)
+]]></system-out>
+</testcase>
+<testcase name="r2_singlePrerequisite_byGrade(String, boolean)[3]" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r2_singlePrerequisite_byGrade(java.lang.String, boolean)]/[test-template-invocation:#3]
+display-name: [3] IS1241 graded D+ -> satisfied = true
+]]></system-out>
+</testcase>
+<testcase name="r2_register_seedStudentWithD_isAccepted(String, String)[2]" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r2_register_seedStudentWithD_isAccepted(java.lang.String, java.lang.String)]/[test-template-invocation:#2]
+display-name: [2] 440103 registers in IS1341-01 - prerequisite CS1322 passed with D
+]]></system-out>
+</testcase>
+<testcase name="r2_register_seedStudentWithD_isAccepted(String, String)[3]" classname="aigen.AiGeneratedR2R4Test" time="0.003">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r2_register_seedStudentWithD_isAccepted(java.lang.String, java.lang.String)]/[test-template-invocation:#3]
+display-name: [3] 440103 registers in IS1330-01 - prerequisite CS1322 passed with D
+]]></system-out>
+</testcase>
+<testcase name="r4_register_afterDroppingClashingSection_isAccepted()" classname="aigen.AiGeneratedR2R4Test" time="0.001">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[method:r4_register_afterDroppingClashingSection_isAccepted()]
+display-name: R4.1 via Registry.register - once the clashing section IS1382-01 is dropped it is no longer on the schedule, so IS1474-01 is accepted
+]]></system-out>
+</testcase>
+<testcase name="r2_register_prerequisiteF_isRejected()" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[method:r2_register_prerequisiteF_isRejected()]
+display-name: R2.2 via Registry.register - prerequisite IS1241 graded F: registration in IS1476-01 is rejected with R2 (boundary, invalid side)
+]]></system-out>
+</testcase>
+<testcase name="r2_1_noneOfSeveralCompleted_notSatisfied()" classname="aigen.AiGeneratedR2R4Test" time="0.002">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[method:r2_1_noneOfSeveralCompleted_notSatisfied()]
+display-name: R2.1 - none of several prerequisites completed is not satisfied
+]]></system-out>
+</testcase>
+<testcase name="r2_register_seedStudentWithD_isAccepted(String, String)[1]" classname="aigen.AiGeneratedR2R4Test" time="0.001">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r2_register_seedStudentWithD_isAccepted(java.lang.String, java.lang.String)]/[test-template-invocation:#1]
+display-name: [1] 440103 registers in IS1476-01 - prerequisite IS1241 passed with D
+]]></system-out>
+</testcase>
+<testcase name="r4_2_meetingTimeOverlaps(String, String, String, boolean, String)[6]" classname="aigen.AiGeneratedR2R4Test" time="0.001">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_2_meetingTimeOverlaps(java.lang.String, java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#6]
+display-name: [6] MON 11:21-12:41 vs MON 10:00-11:20 -> overlaps = false (begins one minute after the scheduled slot ends)
+]]></system-out>
+</testcase>
+<testcase name="r4_2_meetingTimeOverlaps(String, String, String, boolean, String)[5]" classname="aigen.AiGeneratedR2R4Test" time="0.001">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_2_meetingTimeOverlaps(java.lang.String, java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#5]
+display-name: [5] MON 11:19-12:39 vs MON 10:00-11:20 -> overlaps = true (overlaps the end of the scheduled slot by one minute)
+]]></system-out>
+</testcase>
+<testcase name="r4_2_meetingTimeOverlaps(String, String, String, boolean, String)[8]" classname="aigen.AiGeneratedR2R4Test" time="0.002">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_2_meetingTimeOverlaps(java.lang.String, java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#8]
+display-name: [8] MON 10:30-11:00 vs MON 10:00-11:20 -> overlaps = true (lies wholly inside the scheduled slot)
+]]></system-out>
+</testcase>
+<testcase name="r4_2_meetingTimeOverlaps(String, String, String, boolean, String)[7]" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_2_meetingTimeOverlaps(java.lang.String, java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#7]
+display-name: [7] MON 10:00-11:20 vs MON 10:00-11:20 -> overlaps = true (identical times on the same day)
+]]></system-out>
+</testcase>
+<testcase name="r4_1_emptySchedule_noConflict()" classname="aigen.AiGeneratedR2R4Test" time="0.001">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[method:r4_1_emptySchedule_noConflict()]
+display-name: R4.1 - empty schedule: a proposed section cannot conflict with anything (valid partition)
+]]></system-out>
+</testcase>
+<testcase name="r2_register_appliedBeforeR4()" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[method:r2_register_appliedBeforeR4()]
+display-name: Section 5 rule order - R2 is applied before R4: 440103 is rejected from IS1382-01 for the missing prerequisite IS1310 although it also clashes with IS1330-01
+]]></system-out>
+</testcase>
+<testcase name="r4_2_meetingTimeOverlaps(String, String, String, boolean, String)[9]" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_2_meetingTimeOverlaps(java.lang.String, java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#9]
+display-name: [9] MON 09:00-12:00 vs MON 10:00-11:20 -> overlaps = true (wholly contains the scheduled slot)
+]]></system-out>
+</testcase>
+<testcase name="r4_register_otherStudentsScheduleIgnored_isAccepted()" classname="aigen.AiGeneratedR2R4Test" time="0.002">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[method:r4_register_otherStudentsScheduleIgnored_isAccepted()]
+display-name: R4.1 via Registry.register - only the student's own schedule counts: IS1478-01 clashes with IS1341-01 on another student's schedule and is still accepted
+]]></system-out>
+</testcase>
+<testcase name="r2_seedData_hasSatisfiedPrerequisites(String, String, boolean, String)[13]" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r2_seedData_hasSatisfiedPrerequisites(java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#13]
+display-name: [13] student 440104 and course IS1382 -> satisfied = false (IS1310 not on record)
+]]></system-out>
+</testcase>
+<testcase name="r2_seedData_hasSatisfiedPrerequisites(String, String, boolean, String)[14]" classname="aigen.AiGeneratedR2R4Test" time="0.002">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r2_seedData_hasSatisfiedPrerequisites(java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#14]
+display-name: [14] student 440104 and course CS1111 -> satisfied = true (course has no prerequisites)
+]]></system-out>
+</testcase>
+<testcase name="r2_seedData_hasSatisfiedPrerequisites(String, String, boolean, String)[11]" classname="aigen.AiGeneratedR2R4Test" time="0.001">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r2_seedData_hasSatisfiedPrerequisites(java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#11]
+display-name: [11] student 440101 and course IS1480 -> satisfied = true (all three prerequisites passed)
+]]></system-out>
+</testcase>
+<testcase name="r2_seedData_hasSatisfiedPrerequisites(String, String, boolean, String)[12]" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r2_seedData_hasSatisfiedPrerequisites(java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#12]
+display-name: [12] student 440106 and course IS1489 -> satisfied = true (IS1330 passed with C)
+]]></system-out>
+</testcase>
+<testcase name="r2_1_onlyDirectPrerequisitesRequired()" classname="aigen.AiGeneratedR2R4Test" time="0.001">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[method:r2_1_onlyDirectPrerequisitesRequired()]
+display-name: R2.1 - only the course's own prerequisites are required: IS1241 passed (its own prerequisites not on record) satisfies IS1476
+]]></system-out>
+</testcase>
+<testcase name="r2_seedData_hasSatisfiedPrerequisites(String, String, boolean, String)[7]" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r2_seedData_hasSatisfiedPrerequisites(java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#7]
+display-name: [7] student 440105 and course IS1341 -> satisfied = false (CS1322 not on record)
+]]></system-out>
+</testcase>
+<testcase name="r4_register_oneMinuteOverlap_isRejected(String, String, String)[1]" classname="aigen.AiGeneratedR2R4Test" time="0.001">
+<failure message="a rejected attempt must not take a seat in IS1474-01 ==&gt; expected: &lt;18&gt; but was: &lt;19&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: a rejected attempt must not take a seat in IS1474-01 ==> expected: <18> but was: <19>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+	at aigen.AiGeneratedR2R4Test.assertNothingChanged(AiGeneratedR2R4Test.java:146)
+	at aigen.AiGeneratedR2R4Test.r4_register_oneMinuteOverlap_isRejected(AiGeneratedR2R4Test.java:628)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_register_oneMinuteOverlap_isRejected(java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#1]
+display-name: [1] IS1382-01 on schedule, IS1474-01 retimed to SUN 08:41-10:01 -> rejected with R4 (overlaps the start of IS1382-01 by one minute)
+]]></system-out>
+</testcase>
+<testcase name="r2_seedData_hasSatisfiedPrerequisites(String, String, boolean, String)[6]" classname="aigen.AiGeneratedR2R4Test" time="0.002">
+<failure message="IS1130 passed but CS1242 not on record ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: IS1130 passed but CS1242 not on record ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at aigen.AiGeneratedR2R4Test.r2_seedData_hasSatisfiedPrerequisites(AiGeneratedR2R4Test.java:340)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r2_seedData_hasSatisfiedPrerequisites(java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#6]
+display-name: [6] student 440105 and course IS1220 -> satisfied = false (IS1130 passed but CS1242 not on record)
+]]></system-out>
+</testcase>
+<testcase name="r4_register_oneMinuteOverlap_isRejected(String, String, String)[2]" classname="aigen.AiGeneratedR2R4Test" time="0.001">
+<failure message="a rejected attempt must not take a seat in IS1474-01 ==&gt; expected: &lt;18&gt; but was: &lt;19&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: a rejected attempt must not take a seat in IS1474-01 ==> expected: <18> but was: <19>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+	at aigen.AiGeneratedR2R4Test.assertNothingChanged(AiGeneratedR2R4Test.java:146)
+	at aigen.AiGeneratedR2R4Test.r4_register_oneMinuteOverlap_isRejected(AiGeneratedR2R4Test.java:628)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_register_oneMinuteOverlap_isRejected(java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#2]
+display-name: [2] IS1382-01 on schedule, IS1474-01 retimed to SUN 10:49-12:09 -> rejected with R4 (overlaps the end of IS1382-01 by one minute)
+]]></system-out>
+</testcase>
+<testcase name="r2_seedData_hasSatisfiedPrerequisites(String, String, boolean, String)[9]" classname="aigen.AiGeneratedR2R4Test" time="0.002">
+<failure message="IS1241 and IS1290 passed but IS1337 not on record ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: IS1241 and IS1290 passed but IS1337 not on record ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at aigen.AiGeneratedR2R4Test.r2_seedData_hasSatisfiedPrerequisites(AiGeneratedR2R4Test.java:340)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r2_seedData_hasSatisfiedPrerequisites(java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#9]
+display-name: [9] student 440102 and course IS1480 -> satisfied = false (IS1241 and IS1290 passed but IS1337 not on record)
+]]></system-out>
+</testcase>
+<testcase name="r2_seedData_hasSatisfiedPrerequisites(String, String, boolean, String)[8]" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r2_seedData_hasSatisfiedPrerequisites(java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#8]
+display-name: [8] student 440105 and course IS1476 -> satisfied = true (IS1241 passed with C)
+]]></system-out>
+</testcase>
+<testcase name="r2_oneOfThreeFailed_notSatisfied(String)[3]" classname="aigen.AiGeneratedR2R4Test" time="0.001">
+<failure message="IS1337 was failed with F ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: IS1337 was failed with F ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+	at aigen.AiGeneratedR2R4Test.r2_oneOfThreeFailed_notSatisfied(AiGeneratedR2R4Test.java:243)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r2_oneOfThreeFailed_notSatisfied(java.lang.String)]/[test-template-invocation:#3]
+display-name: [3] IS1337 graded F -> not satisfied
+]]></system-out>
+</testcase>
+<testcase name="r2_oneOfThreeFailed_notSatisfied(String)[1]" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r2_oneOfThreeFailed_notSatisfied(java.lang.String)]/[test-template-invocation:#1]
+display-name: [1] IS1241 graded F -> not satisfied
+]]></system-out>
+</testcase>
+<testcase name="r2_oneOfThreeFailed_notSatisfied(String)[2]" classname="aigen.AiGeneratedR2R4Test" time="0.002">
+<failure message="IS1290 was failed with F ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: IS1290 was failed with F ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+	at aigen.AiGeneratedR2R4Test.r2_oneOfThreeFailed_notSatisfied(AiGeneratedR2R4Test.java:243)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r2_oneOfThreeFailed_notSatisfied(java.lang.String)]/[test-template-invocation:#2]
+display-name: [2] IS1290 graded F -> not satisfied
+]]></system-out>
+</testcase>
+<testcase name="r2_register_secondPrerequisiteF_isRejected()" classname="aigen.AiGeneratedR2R4Test" time="0.01">
+<failure message="440105 with IS1130:A and CS1242:F -&gt; IS1220-01: expected rejection by R2 but the registration succeeded ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 440105 with IS1130:A and CS1242:F -> IS1220-01: expected rejection by R2 but the registration succeeded ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:42)
+	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:247)
+	at aigen.AiGeneratedR2R4Test.assertRejectedBy(AiGeneratedR2R4Test.java:135)
+	at aigen.AiGeneratedR2R4Test.r2_register_secondPrerequisiteF_isRejected(AiGeneratedR2R4Test.java:430)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[method:r2_register_secondPrerequisiteF_isRejected()]
+display-name: R2.1/R2.2 via Registry.register - IS1130 passed but CS1242 graded F: registration in IS1220-01 is rejected with R2 (boundary, invalid side)
+]]></system-out>
+</testcase>
+<testcase name="r2_register_messageNamesMissingPrerequisite()" classname="aigen.AiGeneratedR2R4Test" time="0">
+<failure message="440102 -&gt; IS1480-01: expected rejection by R2 but the registration succeeded ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 440102 -> IS1480-01: expected rejection by R2 but the registration succeeded ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:42)
+	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:247)
+	at aigen.AiGeneratedR2R4Test.assertRejectedBy(AiGeneratedR2R4Test.java:135)
+	at aigen.AiGeneratedR2R4Test.r2_register_messageNamesMissingPrerequisite(AiGeneratedR2R4Test.java:438)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[method:r2_register_messageNamesMissingPrerequisite()]
+display-name: R2.1 + N1 - the R2 rejection of 440102 from IS1480-01 names the missing prerequisite IS1337 so the student can act on it
+]]></system-out>
+</testcase>
+<testcase name="r2_seedData_hasSatisfiedPrerequisites(String, String, boolean, String)[10]" classname="aigen.AiGeneratedR2R4Test" time="0.001">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r2_seedData_hasSatisfiedPrerequisites(java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#10]
+display-name: [10] student 440102 and course IS1337 -> satisfied = true (IS1321 passed with A)
+]]></system-out>
+</testcase>
+<testcase name="r2_2_gradesBetterThanD_arePassing(String)[2]" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r2_2_gradesBetterThanD_arePassing(java.lang.String)]/[test-template-invocation:#2]
+display-name: [2] grade A satisfies a prerequisite
+]]></system-out>
+</testcase>
+<testcase name="r2_2_gradesBetterThanD_arePassing(String)[1]" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r2_2_gradesBetterThanD_arePassing(java.lang.String)]/[test-template-invocation:#1]
+display-name: [1] grade A+ satisfies a prerequisite
+]]></system-out>
+</testcase>
+<testcase name="r2_2_gradesBetterThanD_arePassing(String)[4]" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r2_2_gradesBetterThanD_arePassing(java.lang.String)]/[test-template-invocation:#4]
+display-name: [4] grade B+ satisfies a prerequisite
+]]></system-out>
+</testcase>
+<testcase name="r4_2_parseGivesExactMinutes()" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[method:r4_2_parseGivesExactMinutes()]
+display-name: R4.2 (support) - MeetingTime.parse reads SUN 10:50-11:40 as day SUN, minute 650 to minute 700, so seed-data boundaries are exact
+]]></system-out>
+</testcase>
+<testcase name="r2_2_gradesBetterThanD_arePassing(String)[3]" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r2_2_gradesBetterThanD_arePassing(java.lang.String)]/[test-template-invocation:#3]
+display-name: [3] grade A- satisfies a prerequisite
+]]></system-out>
+</testcase>
+<testcase name="r2_2_gradesBetterThanD_arePassing(String)[6]" classname="aigen.AiGeneratedR2R4Test" time="0.003">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r2_2_gradesBetterThanD_arePassing(java.lang.String)]/[test-template-invocation:#6]
+display-name: [6] grade C+ satisfies a prerequisite
+]]></system-out>
+</testcase>
+<testcase name="r2_2_gradesBetterThanD_arePassing(String)[5]" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r2_2_gradesBetterThanD_arePassing(java.lang.String)]/[test-template-invocation:#5]
+display-name: [5] grade B satisfies a prerequisite
+]]></system-out>
+</testcase>
+<testcase name="r2_2_gradesBetterThanD_arePassing(String)[8]" classname="aigen.AiGeneratedR2R4Test" time="0.001">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r2_2_gradesBetterThanD_arePassing(java.lang.String)]/[test-template-invocation:#8]
+display-name: [8] grade D+ satisfies a prerequisite
+]]></system-out>
+</testcase>
+<testcase name="r2_2_gradesBetterThanD_arePassing(String)[7]" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r2_2_gradesBetterThanD_arePassing(java.lang.String)]/[test-template-invocation:#7]
+display-name: [7] grade C satisfies a prerequisite
+]]></system-out>
+</testcase>
+<testcase name="r2_2_missingPrerequisites_namesFailedPrerequisite()" classname="aigen.AiGeneratedR2R4Test" time="0.001">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[method:r2_2_missingPrerequisites_namesFailedPrerequisite()]
+display-name: R2.2 - missingPrerequisites names a prerequisite failed with F (boundary, invalid side)
+]]></system-out>
+</testcase>
+<testcase name="r2_register_oneOfThreeMissing_isRejected()" classname="aigen.AiGeneratedR2R4Test" time="0.034">
+<failure message="440102 -&gt; IS1480-01: expected rejection by R2 but the registration succeeded ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 440102 -> IS1480-01: expected rejection by R2 but the registration succeeded ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:42)
+	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:247)
+	at aigen.AiGeneratedR2R4Test.assertRejectedBy(AiGeneratedR2R4Test.java:135)
+	at aigen.AiGeneratedR2R4Test.r2_register_oneOfThreeMissing_isRejected(AiGeneratedR2R4Test.java:383)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[method:r2_register_oneOfThreeMissing_isRejected()]
+display-name: R2.1 via Registry.register - 440102 is rejected from IS1480-01 with R2: IS1241 and IS1290 passed but the third prerequisite IS1337 is missing
+]]></system-out>
+</testcase>
+<testcase name="r2_register_prerequisiteOnlyRegisteredThisTerm_isRejected()" classname="aigen.AiGeneratedR2R4Test" time="0.001">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[method:r2_register_prerequisiteOnlyRegisteredThisTerm_isRejected()]
+display-name: R2.1 via Registry.register - prerequisite IS1337 registered this term is not completed, so 440102 is rejected from IS1460-01 with R2
+]]></system-out>
+</testcase>
+<testcase name="r2_1_noPrerequisites_satisfiedByEmptyRecord()" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[method:r2_1_noPrerequisites_satisfiedByEmptyRecord()]
+display-name: R2.1 - course with no prerequisites is open to a student with an empty record (valid partition: zero prerequisites)
+]]></system-out>
+</testcase>
+<testcase name="r2_2_nonGradeEntries_areNotPassing(String)[2]" classname="aigen.AiGeneratedR2R4Test" time="0">
+<failure message="DN is not a grade of D or better ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: DN is not a grade of D or better ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+	at aigen.AiGeneratedR2R4Test.r2_2_nonGradeEntries_areNotPassing(AiGeneratedR2R4Test.java:177)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r2_2_nonGradeEntries_areNotPassing(java.lang.String)]/[test-template-invocation:#2]
+display-name: [2] record entry DN does not satisfy a prerequisite
+]]></system-out>
+</testcase>
+<testcase name="r2_2_nonGradeEntries_areNotPassing(String)[1]" classname="aigen.AiGeneratedR2R4Test" time="0.002">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r2_2_nonGradeEntries_areNotPassing(java.lang.String)]/[test-template-invocation:#1]
+display-name: [1] record entry W does not satisfy a prerequisite
+]]></system-out>
+</testcase>
+<testcase name="r2_2_nonGradeEntries_areNotPassing(String)[3]" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r2_2_nonGradeEntries_areNotPassing(java.lang.String)]/[test-template-invocation:#3]
+display-name: [3] record entry IP does not satisfy a prerequisite
+]]></system-out>
+</testcase>
+<testcase name="r2_2_gradeD_isPassing()" classname="aigen.AiGeneratedR2R4Test" time="0.001">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[method:r2_2_gradeD_isPassing()]
+display-name: R2.2 - grade D, the lowest passing grade, satisfies a prerequisite (boundary, valid side)
+]]></system-out>
+</testcase>
+<testcase name="r2_2_missingPrerequisites_doesNotNamePrerequisitesAtD()" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[method:r2_2_missingPrerequisites_doesNotNamePrerequisitesAtD()]
+display-name: R2.2 - missingPrerequisites does not name prerequisites passed with exactly D (boundary, valid side)
+]]></system-out>
+</testcase>
+<testcase name="r2_1_missingPrerequisites_namesEveryMissingOne()" classname="aigen.AiGeneratedR2R4Test" time="0.002">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[method:r2_1_missingPrerequisites_namesEveryMissingOne()]
+display-name: R2.1 - missingPrerequisites names every missing prerequisite when several are missing
+]]></system-out>
+</testcase>
+<testcase name="r4_register_noConflict_isAccepted(String, String, String, String)[2]" classname="aigen.AiGeneratedR2R4Test" time="0.002">
+<failure message="440102 -&gt; IS1382-01 after IS1341-01 (IS1382 ends at 10:50 exactly when IS1341 begins on SUN TUE THU): expected success but was rejected with R4-TIME-CONFLICT - Section IS1382-01 (SUN 10:00-10:50, TUE 10:00-10:50, THU 10:00-10:50) clashes with a section already on your schedule. ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 440102 -> IS1382-01 after IS1341-01 (IS1382 ends at 10:50 exactly when IS1341 begins on SUN TUE THU): expected success but was rejected with R4-TIME-CONFLICT - Section IS1382-01 (SUN 10:00-10:50, TUE 10:00-10:50, THU 10:00-10:50) clashes with a section already on your schedule. ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:42)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:191)
+	at aigen.AiGeneratedR2R4Test.assertAccepted(AiGeneratedR2R4Test.java:128)
+	at aigen.AiGeneratedR2R4Test.r4_register_noConflict_isAccepted(AiGeneratedR2R4Test.java:579)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_register_noConflict_isAccepted(java.lang.String, java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#2]
+display-name: [2] 440102: IS1341-01 then IS1382-01 -> accepted (IS1382 ends at 10:50 exactly when IS1341 begins on SUN TUE THU)
+]]></system-out>
+</testcase>
+<testcase name="r2_register_prerequisiteDOrBetter_isAccepted(String)[1]" classname="aigen.AiGeneratedR2R4Test" time="0.001">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r2_register_prerequisiteDOrBetter_isAccepted(java.lang.String)]/[test-template-invocation:#1]
+display-name: [1] IS1241 graded C -> registered in IS1476-01
+]]></system-out>
+</testcase>
+<testcase name="r4_register_noConflict_isAccepted(String, String, String, String)[1]" classname="aigen.AiGeneratedR2R4Test" time="0.003">
+<failure message="440102 -&gt; IS1341-01 after IS1382-01 (IS1341 starts at 10:50 exactly when IS1382 ends on SUN TUE THU): expected success but was rejected with R4-TIME-CONFLICT - Section IS1341-01 (SUN 10:50-11:40, TUE 10:50-11:40, THU 10:50-11:40) clashes with a section already on your schedule. ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 440102 -> IS1341-01 after IS1382-01 (IS1341 starts at 10:50 exactly when IS1382 ends on SUN TUE THU): expected success but was rejected with R4-TIME-CONFLICT - Section IS1341-01 (SUN 10:50-11:40, TUE 10:50-11:40, THU 10:50-11:40) clashes with a section already on your schedule. ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:42)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:191)
+	at aigen.AiGeneratedR2R4Test.assertAccepted(AiGeneratedR2R4Test.java:128)
+	at aigen.AiGeneratedR2R4Test.r4_register_noConflict_isAccepted(AiGeneratedR2R4Test.java:579)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_register_noConflict_isAccepted(java.lang.String, java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#1]
+display-name: [1] 440102: IS1382-01 then IS1341-01 -> accepted (IS1341 starts at 10:50 exactly when IS1382 ends on SUN TUE THU)
+]]></system-out>
+</testcase>
+<testcase name="r2_register_prerequisiteNotOnRecord_isRejected()" classname="aigen.AiGeneratedR2R4Test" time="0.002">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[method:r2_register_prerequisiteNotOnRecord_isRejected()]
+display-name: R2.1 via Registry.register - 440103 is rejected from IS1474-01 with R2 because prerequisite IS1220 is not on the record; no seat is taken
+]]></system-out>
+</testcase>
+<testcase name="r2_register_prerequisiteDOrBetter_isAccepted(String)[3]" classname="aigen.AiGeneratedR2R4Test" time="0.001">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r2_register_prerequisiteDOrBetter_isAccepted(java.lang.String)]/[test-template-invocation:#3]
+display-name: [3] IS1241 graded D -> registered in IS1476-01
+]]></system-out>
+</testcase>
+<testcase name="r2_register_prerequisiteDOrBetter_isAccepted(String)[2]" classname="aigen.AiGeneratedR2R4Test" time="0.001">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r2_register_prerequisiteDOrBetter_isAccepted(java.lang.String)]/[test-template-invocation:#2]
+display-name: [2] IS1241 graded D+ -> registered in IS1476-01
+]]></system-out>
+</testcase>
+<testcase name="r4_seedSections_hasTimeConflict(String, String, boolean, String)[2]" classname="aigen.AiGeneratedR2R4Test" time="0.002">
+<failure message="IS1474 ends at 10:50 and IS1341 starts at 10:50 on SUN TUE (touching) (2 failures)
+	org.opentest4j.AssertionFailedError: IS1474-01 scheduled, IS1341-01 proposed ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;
+	org.opentest4j.AssertionFailedError: IS1341-01 scheduled, IS1474-01 proposed ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.MultipleFailuresError"><![CDATA[org.opentest4j.MultipleFailuresError: IS1474 ends at 10:50 and IS1341 starts at 10:50 on SUN TUE (touching) (2 failures)
+	org.opentest4j.AssertionFailedError: IS1474-01 scheduled, IS1341-01 proposed ==> expected: <false> but was: <true>
+	org.opentest4j.AssertionFailedError: IS1341-01 scheduled, IS1474-01 proposed ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:80)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:44)
+	at org.junit.jupiter.api.Assertions.assertAll(Assertions.java:2961)
+	at aigen.AiGeneratedR2R4Test.r4_seedSections_hasTimeConflict(AiGeneratedR2R4Test.java:555)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	Suppressed: org.opentest4j.AssertionFailedError: IS1474-01 scheduled, IS1341-01 proposed ==> expected: <false> but was: <true>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+		at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+		at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+		at aigen.AiGeneratedR2R4Test.lambda$r4_seedSections_hasTimeConflict$13(AiGeneratedR2R4Test.java:556)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:682)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 35 more
+	Suppressed: org.opentest4j.AssertionFailedError: IS1341-01 scheduled, IS1474-01 proposed ==> expected: <false> but was: <true>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+		at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+		at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+		at aigen.AiGeneratedR2R4Test.lambda$r4_seedSections_hasTimeConflict$14(AiGeneratedR2R4Test.java:558)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:682)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 35 more
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_seedSections_hasTimeConflict(java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#2]
+display-name: [2] IS1474-01 vs IS1341-01 -> conflict = false (IS1474 ends at 10:50 and IS1341 starts at 10:50 on SUN TUE (touching))
+]]></system-out>
+</testcase>
+<testcase name="r4_seedSections_hasTimeConflict(String, String, boolean, String)[3]" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_seedSections_hasTimeConflict(java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#3]
+display-name: [3] IS1476-01 vs IS1474-01 -> conflict = false (10-minute gap between 09:20 and 09:30 on SUN TUE)
+]]></system-out>
+</testcase>
+<testcase name="r4_severalSlots_clashOnOneDayOnly_isConflict()" classname="aigen.AiGeneratedR2R4Test" time="0.002">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[method:r4_severalSlots_clashOnOneDayOnly_isConflict()]
+display-name: R4.1/R4.2 - several scheduled and proposed slots with a clash on one day only (second proposed slot vs last scheduled slot) is a conflict
+]]></system-out>
+</testcase>
+<testcase name="r4_seedSections_hasTimeConflict(String, String, boolean, String)[1]" classname="aigen.AiGeneratedR2R4Test" time="0.002">
+<failure message="IS1382 ends at 10:50 and IS1341 starts at 10:50 on SUN TUE THU (touching) (2 failures)
+	org.opentest4j.AssertionFailedError: IS1382-01 scheduled, IS1341-01 proposed ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;
+	org.opentest4j.AssertionFailedError: IS1341-01 scheduled, IS1382-01 proposed ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.MultipleFailuresError"><![CDATA[org.opentest4j.MultipleFailuresError: IS1382 ends at 10:50 and IS1341 starts at 10:50 on SUN TUE THU (touching) (2 failures)
+	org.opentest4j.AssertionFailedError: IS1382-01 scheduled, IS1341-01 proposed ==> expected: <false> but was: <true>
+	org.opentest4j.AssertionFailedError: IS1341-01 scheduled, IS1382-01 proposed ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:80)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:44)
+	at org.junit.jupiter.api.Assertions.assertAll(Assertions.java:2961)
+	at aigen.AiGeneratedR2R4Test.r4_seedSections_hasTimeConflict(AiGeneratedR2R4Test.java:555)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	Suppressed: org.opentest4j.AssertionFailedError: IS1382-01 scheduled, IS1341-01 proposed ==> expected: <false> but was: <true>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+		at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+		at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+		at aigen.AiGeneratedR2R4Test.lambda$r4_seedSections_hasTimeConflict$13(AiGeneratedR2R4Test.java:556)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:682)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 35 more
+	Suppressed: org.opentest4j.AssertionFailedError: IS1341-01 scheduled, IS1382-01 proposed ==> expected: <false> but was: <true>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+		at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+		at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+		at aigen.AiGeneratedR2R4Test.lambda$r4_seedSections_hasTimeConflict$14(AiGeneratedR2R4Test.java:558)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:682)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 35 more
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_seedSections_hasTimeConflict(java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#1]
+display-name: [1] IS1382-01 vs IS1341-01 -> conflict = false (IS1382 ends at 10:50 and IS1341 starts at 10:50 on SUN TUE THU (touching))
+]]></system-out>
+</testcase>
+<testcase name="r4_seedSections_hasTimeConflict(String, String, boolean, String)[6]" classname="aigen.AiGeneratedR2R4Test" time="0.001">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_seedSections_hasTimeConflict(java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#6]
+display-name: [6] IS1476-01 vs IS1372-01 -> conflict = false (identical times 08:00-09:20 on different days)
+]]></system-out>
+</testcase>
+<testcase name="r4_seedSections_hasTimeConflict(String, String, boolean, String)[7]" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_seedSections_hasTimeConflict(java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#7]
+display-name: [7] IS1474-01 vs IS1382-01 -> conflict = true (IS1382 10:00-10:50 lies inside IS1474 09:30-10:50 on SUN TUE)
+]]></system-out>
+</testcase>
+<testcase name="r4_seedSections_hasTimeConflict(String, String, boolean, String)[4]" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_seedSections_hasTimeConflict(java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#4]
+display-name: [4] IS1372-01 vs IS1489-01 -> conflict = false (10-minute gap between 09:20 and 09:30 on MON WED)
+]]></system-out>
+</testcase>
+<testcase name="r4_seedSections_hasTimeConflict(String, String, boolean, String)[5]" classname="aigen.AiGeneratedR2R4Test" time="0.002">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_seedSections_hasTimeConflict(java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#5]
+display-name: [5] IS1480-01 vs IS1460-01 -> conflict = false (identical times 13:00-14:20 on different days)
+]]></system-out>
+</testcase>
+<testcase name="r4_register_conflictWithSecondScheduledSection_isRejected()" classname="aigen.AiGeneratedR2R4Test" time="0">
+<failure message="a rejected attempt must not take a seat in IS1474-01 ==&gt; expected: &lt;18&gt; but was: &lt;19&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: a rejected attempt must not take a seat in IS1474-01 ==> expected: <18> but was: <19>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+	at aigen.AiGeneratedR2R4Test.assertNothingChanged(AiGeneratedR2R4Test.java:146)
+	at aigen.AiGeneratedR2R4Test.r4_register_conflictWithSecondScheduledSection_isRejected(AiGeneratedR2R4Test.java:639)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[method:r4_register_conflictWithSecondScheduledSection_isRejected()]
+display-name: R4.1 via Registry.register - the clash is checked against every section on the schedule: IS1474-01 clashes with the second section IS1382-01, not the first, and is rejected
+]]></system-out>
+</testcase>
+<testcase name="r4_register_noConflict_isAccepted(String, String, String, String)[6]" classname="aigen.AiGeneratedR2R4Test" time="0.001">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_register_noConflict_isAccepted(java.lang.String, java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#6]
+display-name: [6] 440101: IS1480-01 then IS1460-01 -> accepted (identical times 13:00-14:20 on different days)
+]]></system-out>
+</testcase>
+<testcase name="r4_register_noConflict_isAccepted(String, String, String, String)[5]" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_register_noConflict_isAccepted(java.lang.String, java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#5]
+display-name: [5] 440106: IS1372-01 then IS1489-01 -> accepted (10-minute gap between 09:20 and 09:30 on MON WED)
+]]></system-out>
+</testcase>
+<testcase name="r2_register_twoPrerequisitesAtD_isAccepted()" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[method:r2_register_twoPrerequisitesAtD_isAccepted()]
+display-name: R2.1/R2.2 via Registry.register - both prerequisites of IS1220 passed with exactly D: registration in IS1220-01 is accepted (boundary, valid side)
+]]></system-out>
+</testcase>
+<testcase name="r4_register_noConflict_isAccepted(String, String, String, String)[4]" classname="aigen.AiGeneratedR2R4Test" time="0.002">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_register_noConflict_isAccepted(java.lang.String, java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#4]
+display-name: [4] 440106: IS1476-01 then IS1474-01 -> accepted (10-minute gap between 09:20 and 09:30 on SUN TUE)
+]]></system-out>
+</testcase>
+<testcase name="r4_seedSections_hasTimeConflict(String, String, boolean, String)[8]" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_seedSections_hasTimeConflict(java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#8]
+display-name: [8] IS1330-01 vs IS1341-01 -> conflict = true (THU 08:00-11:20 overlaps THU 10:50-11:40 (clash on one day only))
+]]></system-out>
+</testcase>
+<testcase name="r4_register_noConflict_isAccepted(String, String, String, String)[3]" classname="aigen.AiGeneratedR2R4Test" time="0.001">
+<failure message="440102 -&gt; IS1341-01 after IS1474-01 (IS1341 starts at 10:50 exactly when IS1474 ends on SUN TUE): expected success but was rejected with R4-TIME-CONFLICT - Section IS1341-01 (SUN 10:50-11:40, TUE 10:50-11:40, THU 10:50-11:40) clashes with a section already on your schedule. ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 440102 -> IS1341-01 after IS1474-01 (IS1341 starts at 10:50 exactly when IS1474 ends on SUN TUE): expected success but was rejected with R4-TIME-CONFLICT - Section IS1341-01 (SUN 10:50-11:40, TUE 10:50-11:40, THU 10:50-11:40) clashes with a section already on your schedule. ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:42)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:191)
+	at aigen.AiGeneratedR2R4Test.assertAccepted(AiGeneratedR2R4Test.java:128)
+	at aigen.AiGeneratedR2R4Test.r4_register_noConflict_isAccepted(AiGeneratedR2R4Test.java:579)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_register_noConflict_isAccepted(java.lang.String, java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#3]
+display-name: [3] 440102: IS1474-01 then IS1341-01 -> accepted (IS1341 starts at 10:50 exactly when IS1474 ends on SUN TUE)
+]]></system-out>
+</testcase>
+<testcase name="r4_seedSections_hasTimeConflict(String, String, boolean, String)[9]" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_seedSections_hasTimeConflict(java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#9]
+display-name: [9] IS1330-01 vs IS1382-01 -> conflict = true (THU 10:00-10:50 lies inside THU 08:00-11:20)
+]]></system-out>
+</testcase>
+<testcase name="r2_allThreePrerequisitesAtD_satisfied()" classname="aigen.AiGeneratedR2R4Test" time="0.001">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[method:r2_allThreePrerequisitesAtD_satisfied()]
+display-name: R2.1/R2.2 - all three prerequisites completed with exactly D are satisfied (boundary, valid side, several prerequisites)
+]]></system-out>
+</testcase>
+<testcase name="r2_2_gradeF_isNotPassing()" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[method:r2_2_gradeF_isNotPassing()]
+display-name: R2.2 - grade F, the grade just below D, does not satisfy a prerequisite (boundary, invalid side)
+]]></system-out>
+</testcase>
+<testcase name="r2_1_oneOfThreeMissing_notSatisfied(String)[2]" classname="aigen.AiGeneratedR2R4Test" time="0">
+<failure message="IS1290 is missing ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: IS1290 is missing ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+	at aigen.AiGeneratedR2R4Test.r2_1_oneOfThreeMissing_notSatisfied(AiGeneratedR2R4Test.java:232)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r2_1_oneOfThreeMissing_notSatisfied(java.lang.String)]/[test-template-invocation:#2]
+display-name: [2] IS1290 not on record -> not satisfied
+]]></system-out>
+</testcase>
+<testcase name="r2_1_oneOfThreeMissing_notSatisfied(String)[3]" classname="aigen.AiGeneratedR2R4Test" time="0">
+<failure message="IS1337 is missing ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: IS1337 is missing ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+	at aigen.AiGeneratedR2R4Test.r2_1_oneOfThreeMissing_notSatisfied(AiGeneratedR2R4Test.java:232)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r2_1_oneOfThreeMissing_notSatisfied(java.lang.String)]/[test-template-invocation:#3]
+display-name: [3] IS1337 not on record -> not satisfied
+]]></system-out>
+</testcase>
+<testcase name="r4_seedSections_hasTimeConflict(String, String, boolean, String)[11]" classname="aigen.AiGeneratedR2R4Test" time="0.002">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_seedSections_hasTimeConflict(java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#11]
+display-name: [11] IS1341-01 vs IS1478-01 -> conflict = true (SUN TUE 10:50-11:40 overlaps 11:00-12:20)
+]]></system-out>
+</testcase>
+<testcase name="r2_1_oneOfThreeMissing_notSatisfied(String)[1]" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r2_1_oneOfThreeMissing_notSatisfied(java.lang.String)]/[test-template-invocation:#1]
+display-name: [1] IS1241 not on record -> not satisfied
+]]></system-out>
+</testcase>
+<testcase name="r4_seedSections_hasTimeConflict(String, String, boolean, String)[12]" classname="aigen.AiGeneratedR2R4Test" time="0.002">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_seedSections_hasTimeConflict(java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#12]
+display-name: [12] IS1489-01 vs IS1476-02 -> conflict = true (MON WED 09:30-10:50 overlaps 10:00-11:20)
+]]></system-out>
+</testcase>
+<testcase name="r4_seedSections_hasTimeConflict(String, String, boolean, String)[10]" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_seedSections_hasTimeConflict(java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#10]
+display-name: [10] IS1480-01 vs IS1478-02 -> conflict = true (identical times on MON WED 13:00-14:20)
+]]></system-out>
+</testcase>
+<testcase name="r4_seedSections_hasTimeConflict(String, String, boolean, String)[13]" classname="aigen.AiGeneratedR2R4Test" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:aigen.AiGeneratedR2R4Test]/[test-template:r4_seedSections_hasTimeConflict(java.lang.String, java.lang.String, boolean, java.lang.String)]/[test-template-invocation:#13]
+display-name: [13] IS1476-02 vs IS1337-01 -> conflict = true (MON WED 10:00-11:20 overlaps 11:00-12:20)
+]]></system-out>
+</testcase>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]
+display-name: JUnit Jupiter
+]]></system-out>
+</testsuite>

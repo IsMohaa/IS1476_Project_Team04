@@ -1,0 +1,383 @@
+{
+  "T1": {
+    "task": "Sara adds IS1476-01 (eligible)",
+    "clicks": 2,
+    "loads": 3,
+    "seconds": 0.477,
+    "notice": [
+      "Registered in IS1476-01 (IS1476).",
+      "ok"
+    ],
+    "seats_before": "19 of 30",
+    "seats_after": "18 of 30",
+    "schedule_rows": 1,
+    "log": [
+      {
+        "step": "sign in as Sara Al-Dosari",
+        "ms": 98.3,
+        "notice": null
+      },
+      {
+        "step": "Add IS1476-01",
+        "ms": 127.8,
+        "notice": "Registered in IS1476-01 (IS1476)."
+      }
+    ]
+  },
+  "T2": {
+    "task": "Abdullah adds IS1474-01 (prerequisite IS1220 missing) and must say why it failed",
+    "clicks": 2,
+    "loads": 3,
+    "seconds": 0.421,
+    "notice": [
+      "Registration failed.",
+      "error"
+    ],
+    "prerequisite_shown_in_notice": false,
+    "completed_courses_listed_on_page": false,
+    "prereq_column_value": "IS1220",
+    "log": [
+      {
+        "step": "sign in as Abdullah Al-Ghamdi",
+        "ms": 98.1,
+        "notice": null
+      },
+      {
+        "step": "Add IS1474-01",
+        "ms": 119.0,
+        "notice": "Registration failed."
+      }
+    ]
+  },
+  "T3": {
+    "task": "Sara adds IS1382-01 (10:00-10:50) then IS1341-01 (10:50-11:40)",
+    "clicks": 3,
+    "loads": 4,
+    "seconds": 0.558,
+    "first": [
+      "Registered in IS1382-01 (IS1382).",
+      "ok"
+    ],
+    "second": [
+      "Registration failed.",
+      "error"
+    ],
+    "log": [
+      {
+        "step": "sign in as Sara Al-Dosari",
+        "ms": 87.5,
+        "notice": null
+      },
+      {
+        "step": "Add IS1382-01",
+        "ms": 122.6,
+        "notice": "Registered in IS1382-01 (IS1382)."
+      },
+      {
+        "step": "Add IS1341-01",
+        "ms": 133.1,
+        "notice": "Registration failed."
+      }
+    ]
+  },
+  "T4": {
+    "task": "Sara builds a legal 18-credit schedule (limit shown: 18)",
+    "clicks": 7,
+    "loads": 8,
+    "seconds": 1.217,
+    "outcomes": [
+      [
+        "IS1476-01",
+        [
+          "Registered in IS1476-01 (IS1476).",
+          "ok"
+        ]
+      ],
+      [
+        "IS1474-01",
+        [
+          "Registered in IS1474-01 (IS1474).",
+          "ok"
+        ]
+      ],
+      [
+        "IS1372-01",
+        [
+          "Registered in IS1372-01 (IS1372).",
+          "ok"
+        ]
+      ],
+      [
+        "IS1478-01",
+        [
+          "Registered in IS1478-01 (IS1478).",
+          "ok"
+        ]
+      ],
+      [
+        "IS1489-01",
+        [
+          "Registered in IS1489-01 (IS1489).",
+          "ok"
+        ]
+      ],
+      [
+        "IS1337-01",
+        [
+          "Registration failed.",
+          "error"
+        ]
+      ]
+    ],
+    "credit_line": "Registered credit hours: 15 · limit this term: 18",
+    "log": [
+      {
+        "step": "sign in as Sara Al-Dosari",
+        "ms": 88.4,
+        "notice": null
+      },
+      {
+        "step": "Add IS1476-01",
+        "ms": 112.3,
+        "notice": "Registered in IS1476-01 (IS1476)."
+      },
+      {
+        "step": "Add IS1474-01",
+        "ms": 125.0,
+        "notice": "Registered in IS1474-01 (IS1474)."
+      },
+      {
+        "step": "Add IS1372-01",
+        "ms": 137.9,
+        "notice": "Registered in IS1372-01 (IS1372)."
+      },
+      {
+        "step": "Add IS1478-01",
+        "ms": 100.7,
+        "notice": "Registered in IS1478-01 (IS1478)."
+      },
+      {
+        "step": "Add IS1489-01",
+        "ms": 142.3,
+        "notice": "Registered in IS1489-01 (IS1489)."
+      },
+      {
+        "step": "Add IS1337-01",
+        "ms": 149.6,
+        "notice": "Registration failed."
+      }
+    ]
+  },
+  "T5": {
+    "task": "Sara drops IS1476-01",
+    "clicks_for_drop": 1,
+    "notice": [
+      "Dropped section IS1476-01.",
+      "ok"
+    ],
+    "confirmation_dialog_shown": false,
+    "seats_when_registered": "18 of 30",
+    "seats_after_drop": "19 of 30",
+    "log": [
+      {
+        "step": "sign in as Sara Al-Dosari",
+        "ms": 96.0,
+        "notice": null
+      },
+      {
+        "step": "Add IS1476-01",
+        "ms": 135.8,
+        "notice": "Registered in IS1476-01 (IS1476)."
+      },
+      {
+        "step": "Drop IS1476-01",
+        "ms": 115.2,
+        "notice": "Dropped section IS1476-01."
+      }
+    ]
+  },
+  "T6": {
+    "task": "Turki adds IS1476-02 after Reem took the last seat",
+    "reem": [
+      "Registered in IS1476-02 (IS1476).",
+      "ok"
+    ],
+    "seats_label_shown": "0 of 30",
+    "add_button_enabled": true,
+    "notice": [
+      "Registration failed.",
+      "error"
+    ],
+    "clicks": 2,
+    "seconds": 0.326,
+    "log": [
+      {
+        "step": "sign in as Turki Al-Otaibi",
+        "ms": 69.0,
+        "notice": null
+      },
+      {
+        "step": "Add IS1476-02",
+        "ms": 134.5,
+        "notice": "Registration failed."
+      }
+    ],
+    "notice_after_reload": "Registration failed."
+  },
+  "T7": {
+    "task": "Sara adds the last row (IS1478-02) of the 15-row list",
+    "page_height_px": 1309,
+    "viewport_h": 720,
+    "scrollY_before": 589,
+    "scrollY_after": 0,
+    "pressed_row_top_after": 1297,
+    "pressed_row_visible_after": false,
+    "notice": [
+      "Registered in IS1478-02 (IS1478).",
+      "ok"
+    ]
+  },
+  "T8": {
+    "attempts": 90,
+    "accepted": 28,
+    "rejected": 62,
+    "max_ms": 192.9,
+    "mean_ms": 138.2,
+    "median_ms": 137.3,
+    "p95_ms": 154.1,
+    "over_2000": 0,
+    "distinct_messages": {
+      "ok: Registered in IS1476-01 (IS1476).": 6,
+      "error: Registration failed.": 62,
+      "ok: Registered in IS1474-01 (IS1474).": 3,
+      "ok: Registered in IS1372-01 (IS1372).": 3,
+      "ok: Registered in IS1478-01 (IS1478).": 6,
+      "ok: Registered in IS1480-01 (IS1480).": 6,
+      "ok: Registered in IS1460-01 (IS1460).": 1,
+      "ok: Registered in IS1220-01 (IS1220).": 2,
+      "ok: Registered in IS1330-01 (IS1330).": 1
+    },
+    "refusals_that_changed_displayed_seats": 14,
+    "max_accepted_ms": 153.3,
+    "max_rejected_ms": 192.9
+  },
+  "T9": {
+    "static": {
+      "lang": null,
+      "viewport_meta": false,
+      "title": "Sara Al-Dosari",
+      "h1": 1,
+      "h2": 2,
+      "buttons": 15,
+      "buttons_with_accessible_context": 0,
+      "distinct_button_labels": [
+        "Add"
+      ],
+      "th_scope": 0,
+      "th_total": 7,
+      "table_captions": 0,
+      "notice_has_alert_role": false,
+      "sections_rows": 16
+    },
+    "external_requests": [],
+    "phone": {
+      "innerWidth": 980,
+      "docWidth": 980,
+      "textPx": 14.72,
+      "buttonH": 26.59375,
+      "buttonW": 48.09375,
+      "scale": 0.398,
+      "effective_text_px": 5.9,
+      "effective_button_px": [
+        19.1,
+        10.6
+      ]
+    },
+    "button_px": [
+      48.1,
+      26.6
+    ],
+    "home_title": "Course Registration",
+    "tabs_to_last_add_button": 15
+  },
+  "T10": {
+    "task": "Sara drops IS1476-01 after the drop deadline (test data copy; data/ untouched)",
+    "notice": [
+      "Registration failed.",
+      "error"
+    ],
+    "log": [
+      {
+        "step": "sign in as Sara Al-Dosari",
+        "ms": 95.6,
+        "notice": null
+      },
+      {
+        "step": "Add IS1476-01",
+        "ms": 120.6,
+        "notice": "Registered in IS1476-01 (IS1476)."
+      },
+      {
+        "step": "Drop IS1476-01",
+        "ms": 136.3,
+        "notice": "Registration failed."
+      }
+    ]
+  },
+  "static_eligibility": {
+    "440101": {
+      "name": "Nawaf Al-Harbi",
+      "offered": 15,
+      "blocked_by_R6": 6,
+      "blocked_by_R2": 0,
+      "doomed": 6
+    },
+    "440102": {
+      "name": "Sara Al-Dosari",
+      "offered": 15,
+      "blocked_by_R6": 3,
+      "blocked_by_R2": 2,
+      "doomed": 5
+    },
+    "440103": {
+      "name": "Turki Al-Otaibi",
+      "offered": 15,
+      "blocked_by_R6": 0,
+      "blocked_by_R2": 8,
+      "doomed": 8
+    },
+    "440104": {
+      "name": "Reem Al-Qahtani",
+      "offered": 15,
+      "blocked_by_R6": 0,
+      "blocked_by_R2": 8,
+      "doomed": 8
+    },
+    "440105": {
+      "name": "Abdullah Al-Ghamdi",
+      "offered": 15,
+      "blocked_by_R6": 0,
+      "blocked_by_R2": 11,
+      "doomed": 11
+    },
+    "440106": {
+      "name": "Lama Al-Shammari",
+      "offered": 15,
+      "blocked_by_R6": 5,
+      "blocked_by_R2": 0,
+      "doomed": 5
+    }
+  },
+  "static_eligibility_total": {
+    "buttons": 90,
+    "doomed": 43
+  },
+  "contrast": {
+    "muted text #666677 on white (class .muted, 14.4px)": 5.63,
+    "body text #1b2430 on white": 15.65,
+    "white on primary button #35506e": 8.32,
+    "body text on table header #eef1f6": 13.83,
+    "error notice border #e0a9a3 vs its fill #fdecea (non-text)": 1.77,
+    "ok notice fill #e6f4ea vs error fill #fdecea (colour-only difference)": 1.01
+  }
+}

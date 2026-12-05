@@ -1,0 +1,35 @@
+Case ID	Requirement	Condition	Technique	Input / precondition	Expected	Actual	Result	Defect ID
+AI-R1-1	R1.1	Credit ceiling 18	BVA	current=14, add=3, max=18	false	false	PASS	-
+AI-R1-2	R1.1	Credit ceiling 18	BVA	current=15, add=3, max=18	false	true	FAIL	AI-D01
+AI-R1-3	R1.1	Credit ceiling 18	BVA	current=16, add=3, max=18	true	true	PASS	-
+AI-R1-4	R1.2	Credit ceiling 12	BVA	current=8, add=3, max=12	false	false	PASS	-
+AI-R1-5	R1.2	Credit ceiling 12	BVA	current=9, add=3, max=12	false	true	FAIL	AI-D01
+AI-R1-6	R1.2	Credit ceiling 12	BVA	current=10, add=3, max=12	true	true	PASS	-
+AI-R1-7	R1.3	Credit ceiling 21	BVA	current=17, add=3, max=21	false	false	PASS	-
+AI-R1-8	R1.3	Credit ceiling 21	BVA	current=18, add=3, max=21	false	true	FAIL	AI-D01
+AI-R1-9	R1.3	Credit ceiling 21	BVA	current=19, add=3, max=21	true	true	PASS	-
+AI-R1-10	R1.2	Warning GPA cutoff	BVA	GPA=1.99, completed=80	12	12	PASS	-
+AI-R1-11	R1.2	Warning GPA cutoff	BVA	GPA=2.0, completed=80	18	18	PASS	-
+AI-R1-12	R1.2	Warning GPA cutoff	BVA	GPA=2.01, completed=80	18	18	PASS	-
+AI-R1-13	R1.3	Graduating cutoff (assumption A2)	BVA	GPA=3.0, remaining=20	true	true	PASS	-
+AI-R1-14	R1.3	Graduating cutoff (assumption A2)	BVA	GPA=3.0, remaining=21	true	true	PASS	-
+AI-R1-15	R1.3	Graduating cutoff (assumption A2)	BVA	GPA=3.0, remaining=22	false	false	PASS	-
+AI-R1-16	R1.4	Degree total and remaining credits	EP/BVA	completed=0	134	134	PASS	-
+AI-R1-17	R1.4	Degree total and remaining credits	EP/BVA	completed=113	21	21	PASS	-
+AI-R1-18	R1.4	Degree total and remaining credits	EP/BVA	completed=133	1	1	PASS	-
+AI-R1-19	R1.4	Degree total and remaining credits	EP/BVA	completed=134	0	0	PASS	-
+AI-R1-20	R1.1/R1.2/R1.3; Section 5	Standing and graduation precedence (A1/A2)	Decision table	GPA=1.85, completed=80	12	12	PASS	-
+AI-R1-21	R1.1/R1.2/R1.3; Section 5	Standing and graduation precedence (A1/A2)	Decision table	GPA=1.85, completed=119	21	12	FAIL	AI-D05
+AI-R1-22	R1.1/R1.2/R1.3; Section 5	Standing and graduation precedence (A1/A2)	Decision table	GPA=3.0, completed=80	18	18	PASS	-
+AI-R1-23	R1.1/R1.2/R1.3; Section 5	Standing and graduation precedence (A1/A2)	Decision table	GPA=3.0, completed=119	21	21	PASS	-
+AI-R6-1	R6.1	Repeat policy	EP / ordered grade boundary	prior grade=A	true	true	PASS	-
+AI-R6-2	R6.1	Repeat policy	EP / ordered grade boundary	prior grade=B+	true	true	PASS	-
+AI-R6-3	R6.1	Repeat policy	EP / ordered grade boundary	prior grade=B	true	true	PASS	-
+AI-R6-4	R6.1	Repeat policy	EP / ordered grade boundary	prior grade=C+	true	false	FAIL	AI-D06
+AI-R6-5	R6.1	Repeat policy	EP / ordered grade boundary	prior grade=C	true	true	PASS	-
+AI-R6-6	R6.2	Repeat policy	EP / ordered grade boundary	prior grade=D+	false	false	PASS	-
+AI-R6-7	R6.2	Repeat policy	EP / ordered grade boundary	prior grade=D	false	false	PASS	-
+AI-INT-1	R1.1	Accept exactly 18 credits	Integration	open term; normal student; 15+3; free seat; no prereqs/clashes	OK	R1-CREDIT-LIMIT	FAIL	AI-D01
+AI-INT-2	Section 5; R1.1/R6.1	First rejecting rule	Decision table / integration	open term; 16+3 credits; prior C; free seat; no prereqs/clashes	R1-CREDIT-LIMIT	R6-REPEAT	FAIL	AI-D07
+AI-INT-3	R6.1	Repeat C+ below credit limit	Integration	open term; 9+3 credits; prior C+; free seat; no prereqs/clashes	R6-REPEAT	OK	FAIL	AI-D06
+AI-INT-4	R6.2	Repeat D+ below credit limit	Integration	open term; 9+3 credits; prior D+; free seat; no prereqs/clashes	OK	OK	PASS	-

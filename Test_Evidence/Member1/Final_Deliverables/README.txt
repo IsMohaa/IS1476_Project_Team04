@@ -1,1 +1,0 @@
-Member 1 handoff: see ../README.md for current deliverables, additional R1/R6 results, test commands, disclosure and pending team integration. Earlier evidence remains preserved in Original_Test_Evidence and Git history.

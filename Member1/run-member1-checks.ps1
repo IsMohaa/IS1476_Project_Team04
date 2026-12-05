@@ -1,8 +1,8 @@
 $ErrorActionPreference = 'Stop'
-Set-Location $PSScriptRoot
+Set-Location (Join-Path $PSScriptRoot '..')
 New-Item -ItemType Directory -Force system/out,system/out-tests | Out-Null
 $sources = @(Get-ChildItem system/src/registration/*.java | ForEach-Object FullName)
-$qa = 'Test_Evidence/Member1/Final_Deliverables/tests/qa'
+$qa = 'Member1/Test_Evidence/tests/qa'
 & javac -d system/out $sources
 if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 & javac -cp system/out -d system/out-tests "$qa/AI_R1_R6.java" "$qa/R1R6Supplement.java"

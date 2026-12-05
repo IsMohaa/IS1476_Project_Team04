@@ -1,0 +1,135 @@
+PASS  R2 Prerequisites > Rule function: RegistrationRules.hasSatisfiedPrerequisites > R2-01 [R2.1, EP] a course with no prerequisites is open to a student with no history
+PASS  R2 Prerequisites > Rule function: RegistrationRules.hasSatisfiedPrerequisites > R2-02 [R2.1, EP] the single prerequisite has been passed
+PASS  R2 Prerequisites > Rule function: RegistrationRules.hasSatisfiedPrerequisites > R2-03 [R2.1, EP] the single prerequisite has never been taken
+PASS  R2 Prerequisites > Rule function: RegistrationRules.hasSatisfiedPrerequisites > R2-04 [R2.1, EP] all three prerequisites have been passed
+PASS  R2 Prerequisites > Rule function: RegistrationRules.hasSatisfiedPrerequisites > R2-05..07 one prerequisite of several is missing [R2-05, first, IS1290:B,IS1337:C]
+FAIL  R2 Prerequisites > Rule function: RegistrationRules.hasSatisfiedPrerequisites > R2-05..07 one prerequisite of several is missing [R2-06, middle, IS1241:B,IS1337:C]
+      => java.lang.AssertionError: R2.1 requires EVERY prerequisite; the middle one is missing ==> expected: <false> but was: <true>
+FAIL  R2 Prerequisites > Rule function: RegistrationRules.hasSatisfiedPrerequisites > R2-05..07 one prerequisite of several is missing [R2-07, last, IS1241:B,IS1290:B]
+      => java.lang.AssertionError: R2.1 requires EVERY prerequisite; the last one is missing ==> expected: <false> but was: <true>
+PASS  R2 Prerequisites > Rule function: RegistrationRules.hasSatisfiedPrerequisites > R2-08 [R2.2, BVA] D - the lowest passing grade - satisfies the prerequisite
+PASS  R2 Prerequisites > Rule function: RegistrationRules.hasSatisfiedPrerequisites > R2-09 [R2.2, BVA, added data] a grade below D (F) does not satisfy the prerequisite
+PASS  R2 Prerequisites > Rule function: RegistrationRules.hasSatisfiedPrerequisites > R2-10 every grade above D on the published scale is a pass [A]
+PASS  R2 Prerequisites > Rule function: RegistrationRules.hasSatisfiedPrerequisites > R2-10 every grade above D on the published scale is a pass [A-]
+PASS  R2 Prerequisites > Rule function: RegistrationRules.hasSatisfiedPrerequisites > R2-10 every grade above D on the published scale is a pass [B+]
+PASS  R2 Prerequisites > Rule function: RegistrationRules.hasSatisfiedPrerequisites > R2-10 every grade above D on the published scale is a pass [B]
+PASS  R2 Prerequisites > Rule function: RegistrationRules.hasSatisfiedPrerequisites > R2-10 every grade above D on the published scale is a pass [C+]
+PASS  R2 Prerequisites > Rule function: RegistrationRules.hasSatisfiedPrerequisites > R2-10 every grade above D on the published scale is a pass [C]
+FAIL  R2 Prerequisites > Position of R2 in the rule order (Section 5) > R2-17 [Section 5, ruling 6.1, added data] when R1 and R2 are both broken, R1 rejects
+      => java.lang.AssertionError: (1 failure) rules apply from R1 to R7, so R1 must reject first; got R2-PREREQUISITE ==> expected: <true> but was: <false>
+FAIL  R2 Prerequisites > Position of R2 in the rule order (Section 5) > R2-18 [Section 5, ruling 6.2, added data] after the add deadline a missing prerequisite rejects under R2, not R5
+      => java.lang.AssertionError: (1 failure) ruling 6.2: the prerequisite message is the correct one; got R5-ADD-WINDOW ==> expected: <true> but was: <false>
+PASS  R2 Prerequisites > Registration attempts (Registry.register) > R2-15 [R2.2, BVA, seed] Turki passed IS1241 with D and may register in IS1476-01
+PASS  R2 Prerequisites > Registration attempts (Registry.register) > R2-11 [R2.1, N1, added data] the rejection names every missing prerequisite
+PASS  R2 Prerequisites > Registration attempts (Registry.register) > R2-12 [R2.1, seed] Lama has passed all three IS1480 prerequisites and is registered
+PASS  R2 Prerequisites > Registration attempts (Registry.register) > R2-13 [R2.1, seed] Abdullah has not passed IS1220 and is refused IS1474-01 under R2
+FAIL  R2 Prerequisites > Registration attempts (Registry.register) > R2-14 [R2.1, seed] Reem lacks IS1337 (has the other two) and is refused IS1480-01 under R2
+      => java.lang.AssertionError: (2 failures) registered without IS1337: OK: Registered in IS1480-01 (IS1480). ==> expected: <false> but was: <true> | refused by R2, not OK ==> expected: <true> but was: <false>
+PASS  R2 Prerequisites > Registration attempts (Registry.register) > R2-16 [ruling 2.3, added data] repeating a D course this term still satisfies it as a prerequisite
+FAIL  R4 Timetable conflicts > Position of R4 in the rule order (Section 5) > R4-20 [Section 5, ruling 6.1, added data] when R1 and R4 are both broken, R1 rejects
+      => java.lang.AssertionError: (1 failure) rules apply from R1 to R7, so R1 must reject first; got R4-TIME-CONFLICT ==> expected: <true> but was: <false>
+FAIL  R4 Timetable conflicts > Registration attempts (Registry.register) > R4-14 [R4.2, BVA, seed] Sara adds IS1382-01 then IS1341-01, which starts as it ends - both registered
+      => java.lang.AssertionError: (1 failure) R4.2 - touching sessions do not conflict: REJECTED R4-TIME-CONFLICT: Section IS1341-01 (SUN 10:50-11:40, TUE 10:50-11:40, THU 10:50-11:40) clashes with a section already on your schedule. ==> expected: <true> but was: <false>
+PASS  R4 Timetable conflicts > Registration attempts (Registry.register) > R4-16 [R4.1, EP, seed] Nawaf has IS1480-01; IS1478-02 meets at the same times - refused under R4
+FAIL  R4 Timetable conflicts > Registration attempts (Registry.register) > R4-17 [R4.1, R3.2, seed] a refused clashing attempt does not take a seat in the section
+      => java.lang.AssertionError: the student was refused, so no seat may be counted as taken ==> expected: <18> but was: <17>
+PASS  R4 Timetable conflicts > Registration attempts (Registry.register) > R4-18 [R4.1, seed] a dropped section is no longer on the schedule, so it cannot clash
+PASS  R4 Timetable conflicts > Registration attempts (Registry.register) > R4-19 [R4.1, N1, seed] the refusal tells the student the section clashes with their timetable
+PASS  R4 Timetable conflicts > Registration attempts (Registry.register) > R4-15 [R4.1, EP, seed] Sara adds IS1476-01 then IS1474-01, ten minutes apart - both registered
+PASS  R4 Timetable conflicts > Rule function: two slots (MeetingTime.overlaps), booked slot SUN 10:00-10:50 > R4-01..10 one proposed slot against one booked slot [R4-01, EP, different day and the same time, MON 10:00-10:50, false]
+PASS  R4 Timetable conflicts > Rule function: two slots (MeetingTime.overlaps), booked slot SUN 10:00-10:50 > R4-01..10 one proposed slot against one booked slot [R4-02, BVA, starts 1 minute before the booked slot ends, SUN 10:49-11:40, true]
+FAIL  R4 Timetable conflicts > Rule function: two slots (MeetingTime.overlaps), booked slot SUN 10:00-10:50 > R4-01..10 one proposed slot against one booked slot [R4-03, BVA, starts exactly when the booked slot ends, SUN 10:50-11:40, false]
+      => java.lang.AssertionError: R4-03: starts exactly when the booked slot ends (SUN 10:50-11:40 against SUN 10:00-10:50) ==> expected: <false> but was: <true>
+PASS  R4 Timetable conflicts > Rule function: two slots (MeetingTime.overlaps), booked slot SUN 10:00-10:50 > R4-01..10 one proposed slot against one booked slot [R4-04, BVA, starts 1 minute after the booked slot ends, SUN 10:51-11:40, false]
+PASS  R4 Timetable conflicts > Rule function: two slots (MeetingTime.overlaps), booked slot SUN 10:00-10:50 > R4-01..10 one proposed slot against one booked slot [R4-05, BVA, ends 1 minute after the booked slot starts, SUN 09:10-10:01, true]
+FAIL  R4 Timetable conflicts > Rule function: two slots (MeetingTime.overlaps), booked slot SUN 10:00-10:50 > R4-01..10 one proposed slot against one booked slot [R4-06, BVA, ends exactly when the booked slot starts, SUN 09:10-10:00, false]
+      => java.lang.AssertionError: R4-06: ends exactly when the booked slot starts (SUN 09:10-10:00 against SUN 10:00-10:50) ==> expected: <false> but was: <true>
+PASS  R4 Timetable conflicts > Rule function: two slots (MeetingTime.overlaps), booked slot SUN 10:00-10:50 > R4-01..10 one proposed slot against one booked slot [R4-07, BVA, ends 1 minute before the booked slot starts, SUN 09:10-09:59, false]
+PASS  R4 Timetable conflicts > Rule function: two slots (MeetingTime.overlaps), booked slot SUN 10:00-10:50 > R4-01..10 one proposed slot against one booked slot [R4-08, EP, lies wholly inside the booked slot, SUN 10:10-10:40, true]
+PASS  R4 Timetable conflicts > Rule function: two slots (MeetingTime.overlaps), booked slot SUN 10:00-10:50 > R4-01..10 one proposed slot against one booked slot [R4-09, EP, wholly encloses the booked slot, SUN 09:00-12:00, true]
+PASS  R4 Timetable conflicts > Rule function: two slots (MeetingTime.overlaps), booked slot SUN 10:00-10:50 > R4-01..10 one proposed slot against one booked slot [R4-10, EP, is identical to the booked slot, SUN 10:00-10:50, true]
+PASS  R4 Timetable conflicts > Rule function: whole timetables (RegistrationRules.hasTimeConflict) > R4-11 [R4.1, EP] nothing on the schedule yet - no conflict
+FAIL  R4 Timetable conflicts > Rule function: whole timetables (RegistrationRules.hasTimeConflict) > R4-13 [R4.2, BVA] sections that touch on all three shared days (IS1382-01 / IS1341-01) - no conflict
+      => java.lang.AssertionError: expected: <false> but was: <true>
+PASS  R4 Timetable conflicts > Rule function: whole timetables (RegistrationRules.hasTimeConflict) > R4-12 [R4.1, EP] three-day section clashes on Thursday only - conflict
+PASS  End-to-end through the web interface > E2E-01 [Section 1] the sign-in page lists every student in the seed data
+PASS  End-to-end through the web interface > E2E-02 [Section 1, R3] adding a section puts it on the schedule, adds its hours and takes one seat
+PASS  End-to-end through the web interface > E2E-03 [R3.1, R3.2, R3.3] the last seat is taken, the next student is refused, a drop frees it for them
+PASS  End-to-end through the web interface > E2E-04 [R2.1] Abdullah, without IS1220, presses Add on IS1474-01 - refused, schedule unchanged
+FAIL  End-to-end through the web interface > E2E-05 [N1, R2.1] the refusal on the page tells Abdullah he is missing the prerequisite IS1220
+      => java.lang.AssertionError: N1 - the student must be told which requirement was not met; the page says: "Registration failed." ==> expected: <true> but was: <false>
+FAIL  End-to-end through the web interface > E2E-06 [R2.1] Reem, without IS1337, presses Add on IS1480-01 - refused
+      => java.lang.AssertionError: IS1480 needs IS1241, IS1290 and IS1337; Reem has not passed IS1337. Page notice: Registered in IS1480-01 (IS1480). ==> expected: <false> but was: <true>
+FAIL  End-to-end through the web interface > E2E-07 [R4.2] Sara adds IS1382-01 then IS1341-01, which starts as the first ends - both on the schedule
+      => java.lang.AssertionError: touching sessions do not conflict. Page notice: Registration failed. ==> expected: <[IS1382-01, IS1341-01]> but was: <[IS1382-01]>
+PASS  End-to-end through the web interface > E2E-08 [R4.1] Nawaf has IS1480-01 and presses Add on IS1478-02 (same times) - refused
+FAIL  End-to-end through the web interface > E2E-09 [N1, R4.1] the refusal on the page tells Nawaf the section clashes with his timetable
+      => java.lang.AssertionError: N1 - the student must be told which requirement was not met; the page says: "Registration failed." ==> expected: <true> but was: <false>
+FAIL  End-to-end through the web interface > E2E-10 [R3.2, R4.1] after the refused clash, IS1478-02 shows the same number of free seats
+      => java.lang.AssertionError: nobody was registered, so the free-seat count must not fall ==> expected: <18> but was: <17>
+PASS  End-to-end through the web interface > E2E-11 [robustness] an unknown student id gives an error page and the system keeps serving
+PASS  R3 Section capacity > Rule function: when is a section full (Section.isFull / seatsAvailable) > R3-01..07 [R3.2] a section is full exactly when registered students reach capacity [R3-01, BVA, 30, 29, false, 1]
+PASS  R3 Section capacity > Rule function: when is a section full (Section.isFull / seatsAvailable) > R3-01..07 [R3.2] a section is full exactly when registered students reach capacity [R3-02, BVA, 30, 30, true, 0]
+PASS  R3 Section capacity > Rule function: when is a section full (Section.isFull / seatsAvailable) > R3-01..07 [R3.2] a section is full exactly when registered students reach capacity [R3-03, BVA, 30, 31, true, -1]
+PASS  R3 Section capacity > Rule function: when is a section full (Section.isFull / seatsAvailable) > R3-01..07 [R3.2] a section is full exactly when registered students reach capacity [R3-04, EP, 30, 0, false, 30]
+PASS  R3 Section capacity > Rule function: when is a section full (Section.isFull / seatsAvailable) > R3-01..07 [R3.2] a section is full exactly when registered students reach capacity [R3-05, BVA, 1, 0, false, 1]
+PASS  R3 Section capacity > Rule function: when is a section full (Section.isFull / seatsAvailable) > R3-01..07 [R3.2] a section is full exactly when registered students reach capacity [R3-06, BVA, 1, 1, true, 0]
+PASS  R3 Section capacity > Rule function: when is a section full (Section.isFull / seatsAvailable) > R3-01..07 [R3.2] a section is full exactly when registered students reach capacity [R3-07, BVA, 0, 0, true, 0]
+PASS  R3 Section capacity > Registration attempts (Registry.register / drop) > R3-08 [R3.1, R3.2, BVA, seed] Sara takes the last seat of IS1476-02 (29 of 30) - registered, section now full
+PASS  R3 Section capacity > Registration attempts (Registry.register / drop) > R3-09 [R3.1, BVA, seed] IS1476-02 is full; Reem is refused under R3 and nothing changes
+PASS  R3 Section capacity > Registration attempts (Registry.register / drop) > R3-10 [R3.1, BVA, added data] section of capacity 1: the first student is registered, the second refused
+PASS  R3 Section capacity > Registration attempts (Registry.register / drop) > R3-11 [R3.3, seed] Sara drops IS1476-02 - the seat is free at once and Reem can take it
+PASS  R3 Section capacity > Registration attempts (Registry.register / drop) > R3-12 [R3.3, EP, seed] a refused drop (not registered) does not add a seat
+FAIL  R3 Section capacity > Registration attempts (Registry.register / drop) > R3-13 [R3.2, R1, added data] an attempt refused for the credit limit does not take a seat
+      => java.lang.AssertionError: (1 failure) R3.2 counts registered students; the refused attempt must not take a seat ==> expected: <20> but was: <19>
+PASS  R3 Section capacity > Registration attempts (Registry.register / drop) > R3-14 [R3.2, EP, seed] an accepted registration takes exactly one seat; seats elsewhere are unchanged
+PASS  R5 Registration windows > Rule function on a term that crosses 31 December (added data) > R5-13..16 [R5.1, Sec. 2] add window across the year boundary [R5-13, BVA, 2026-12-26, false]
+PASS  R5 Registration windows > Rule function on a term that crosses 31 December (added data) > R5-13..16 [R5.1, Sec. 2] add window across the year boundary [R5-14, BVA, 2026-12-27, true]
+PASS  R5 Registration windows > Rule function on a term that crosses 31 December (added data) > R5-13..16 [R5.1, Sec. 2] add window across the year boundary [R5-15, BVA, 2027-01-07, true]
+PASS  R5 Registration windows > Rule function on a term that crosses 31 December (added data) > R5-13..16 [R5.1, Sec. 2] add window across the year boundary [R5-16, BVA, 2027-01-08, false]
+PASS  R5 Registration windows > Rule function on a term that crosses 31 December (added data) > R5-17..21 [R5.2, Sec. 2] drop window across the year boundary [R5-17, BVA, 2026-12-26, false]
+FAIL  R5 Registration windows > Rule function on a term that crosses 31 December (added data) > R5-17..21 [R5.2, Sec. 2] drop window across the year boundary [R5-18, BVA, 2026-12-27, true]
+      => java.lang.AssertionError: R5-18 on 2026-12-27 ==> expected: <true> but was: <false>
+FAIL  R5 Registration windows > Rule function on a term that crosses 31 December (added data) > R5-17..21 [R5.2, Sec. 2] drop window across the year boundary [R5-19, EP, 2027-01-20, true]
+      => java.lang.AssertionError: R5-19 on 2027-01-20 ==> expected: <true> but was: <false>
+FAIL  R5 Registration windows > Rule function on a term that crosses 31 December (added data) > R5-17..21 [R5.2, Sec. 2] drop window across the year boundary [R5-20, BVA, 2027-03-18, true]
+      => java.lang.AssertionError: R5-20 on 2027-03-18 ==> expected: <true> but was: <false>
+PASS  R5 Registration windows > Rule function on a term that crosses 31 December (added data) > R5-17..21 [R5.2, Sec. 2] drop window across the year boundary [R5-21, BVA, 2027-03-19, false]
+FAIL  R5 Registration windows > Position of R5 in the rule order (Section 5) > R5-27 [Section 5, seed] after the add deadline Reem tries the full IS1476-02 - R3 rejects before R5
+      => java.lang.AssertionError: (1 failure) rules apply from R1 to R7 and the first that rejects ends the attempt; got R5-ADD-WINDOW ==> expected: <true> but was: <false>
+PASS  R5 Registration windows > Rule function on the seed term (Term.isAddOpen / isDropOpen) > R5-01..05 [R5.1] add window from the first day of term up to and including the add deadline [R5-01, BVA, 2026-08-22, false]
+PASS  R5 Registration windows > Rule function on the seed term (Term.isAddOpen / isDropOpen) > R5-01..05 [R5.1] add window from the first day of term up to and including the add deadline [R5-02, BVA, 2026-08-23, true]
+PASS  R5 Registration windows > Rule function on the seed term (Term.isAddOpen / isDropOpen) > R5-01..05 [R5.1] add window from the first day of term up to and including the add deadline [R5-03, EP, 2026-08-30, true]
+PASS  R5 Registration windows > Rule function on the seed term (Term.isAddOpen / isDropOpen) > R5-01..05 [R5.1] add window from the first day of term up to and including the add deadline [R5-04, BVA, 2026-09-03, true]
+PASS  R5 Registration windows > Rule function on the seed term (Term.isAddOpen / isDropOpen) > R5-01..05 [R5.1] add window from the first day of term up to and including the add deadline [R5-05, BVA, 2026-09-04, false]
+PASS  R5 Registration windows > Rule function on the seed term (Term.isAddOpen / isDropOpen) > R5-06..10 [R5.2] drop window from the first day of term up to and including the drop deadline [R5-06, BVA, 2026-08-22, false]
+PASS  R5 Registration windows > Rule function on the seed term (Term.isAddOpen / isDropOpen) > R5-06..10 [R5.2] drop window from the first day of term up to and including the drop deadline [R5-07, BVA, 2026-08-23, true]
+PASS  R5 Registration windows > Rule function on the seed term (Term.isAddOpen / isDropOpen) > R5-06..10 [R5.2] drop window from the first day of term up to and including the drop deadline [R5-08, EP, 2026-10-01, true]
+PASS  R5 Registration windows > Rule function on the seed term (Term.isAddOpen / isDropOpen) > R5-06..10 [R5.2] drop window from the first day of term up to and including the drop deadline [R5-09, BVA, 2026-11-12, true]
+PASS  R5 Registration windows > Rule function on the seed term (Term.isAddOpen / isDropOpen) > R5-06..10 [R5.2] drop window from the first day of term up to and including the drop deadline [R5-10, BVA, 2026-11-13, false]
+FAIL  R5 Registration windows > Rule function on the seed term (Term.isAddOpen / isDropOpen) > R5-11 [R5.2, EP] a date in the following year, inside the same day-of-year range - drop closed
+      => java.lang.AssertionError: the seed term ended on 2026-11-12, so 2027-10-01 is outside the drop window ==> expected: <false> but was: <true>
+PASS  R5 Registration windows > Rule function on the seed term (Term.isAddOpen / isDropOpen) > R5-12 [R5.3] in the seed term the drop deadline is later than the add deadline
+PASS  R5 Registration windows > Registration attempts (Registry.register / drop) > R5-22 [R5.1, BVA, seed] Sara adds IS1476-01 on the add deadline (2026-09-03) - registered
+PASS  R5 Registration windows > Registration attempts (Registry.register / drop) > R5-23 [R5.1, BVA, seed] Sara adds IS1476-01 the day after the add deadline - refused under R5, no seat taken
+PASS  R5 Registration windows > Registration attempts (Registry.register / drop) > R5-24 [R5.2, BVA, seed] Sara drops IS1476-01 on the drop deadline (2026-11-12) - dropped, seat returned
+PASS  R5 Registration windows > Registration attempts (Registry.register / drop) > R5-25 [R5.2, BVA, seed] Sara drops IS1476-01 the day after the drop deadline - refused under R5, still registered
+FAIL  R5 Registration windows > Registration attempts (Registry.register / drop) > R5-26 [R5.2, Sec. 2, added data] cross-year term: Sara adds on 2026-12-28 and drops on 2027-01-20 - dropped
+      => java.lang.AssertionError: (1 failure) 2027-01-20 is before the drop deadline 2027-03-18: REJECTED R5-DROP-WINDOW: The drop period for Cross-year term closed on 2027-03-18. ==> expected: <true> but was: <false>
+FAIL  R7 Duplicate registration > Position of R7 in the rule order (Section 5) > R7-08 [Section 5, seed] Sara has IS1476-01 and tries the full IS1476-02 - R3 rejects before R7
+      => java.lang.AssertionError: (1 failure) R3 comes before R7 in Section 5; got R0-DUPLICATE-COURSE ==> expected: <true> but was: <false>
+PASS  R7 Duplicate registration > Position of R7 in the rule order (Section 5) > R7-09 [Section 5, seed] after the add deadline Sara repeats IS1476-01 - R5 rejects before R7
+PASS  R7 Duplicate registration > Registration attempts (Registry.register) > R7-04 [R7.2, R3.3, EP, seed] add IS1476-01, drop it, add it again - registered
+PASS  R7 Duplicate registration > Registration attempts (Registry.register) > R7-01 [R7.2, EP, seed] Sara adds IS1476-01 twice - second refused, one entry, one seat, 3 hours
+PASS  R7 Duplicate registration > Registration attempts (Registry.register) > R7-03 [R7.1, EP, seed] sections of two different courses (IS1476-01, IS1478-01) - both registered
+PASS  R7 Duplicate registration > Registration attempts (Registry.register) > R7-05 [R7.1, EP, seed] add IS1478-01, drop it, add IS1478-02 - registered
+PASS  R7 Duplicate registration > Registration attempts (Registry.register) > R7-06 [R7.2, EP, seed] Sara and Reem each add IS1476-01 - both registered (duplicates are per student)
+PASS  R7 Duplicate registration > Registration attempts (Registry.register) > R7-07 [R7.1, R7.2, N1, seed] the rule engine's refusal says the student is already registered
+PASS  R7 Duplicate registration > Registration attempts (Registry.register) > R7-02 [R7.1, EP, seed] Sara has IS1478-01 and adds IS1478-02 - refused, no seat taken in IS1478-02
+FAIL  End-to-end for R3, R5 and R7 > E2E-13 [N1, R7.1] Sara has IS1478-01 and adds IS1478-02 - the notice says she is already in that course
+      => java.lang.AssertionError: (1 failure) N1 - the student must be told which requirement was not met; the page says: "Registration failed." ==> expected: <true> but was: <false>
+FAIL  End-to-end for R3, R5 and R7 > E2E-15 [R5.2, Sec. 2, added term] cross-year term: Sara presses Drop on 2027-01-20 - IS1476-01 leaves her schedule
+      => java.lang.AssertionError: (2 failures) notice: Registration failed. ==> expected: <false> but was: <true> | the drop window is open until 2027-03-18; schedule shows [IS1476-01] ==> expected: <true> but was: <false>
+PASS  End-to-end for R3, R5 and R7 > E2E-14 [R5.1] the day after the add deadline Sara presses Add - refused, schedule unchanged
+PASS  End-to-end for R3, R5 and R7 > E2E-12 [R7.2] Sara presses Add on IS1476-01 twice - listed once, 3 hours, one seat taken
+TOTAL 108 run, 82 passed, 26 failed

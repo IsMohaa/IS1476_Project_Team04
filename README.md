@@ -1,54 +1,63 @@
-# IS1476 - Project Team 04
+# IS1476 — Project Team 04
 
-**Course:** Software Quality and Experience  
-**System:** Al-Manara University Student Registration System
+**Course:** IS1476 — Software Quality and Experience  
+**Project:** Al-Manara University Student Registration System
 
-## Team work
+## Project overview
 
-| Member | Main tasks | Tests |
-| --- | --- | --- |
-| [Member 1](Member1/) | D1, D2, D8 | R1 and R6 |
-| [Member 2](Member2/) | D4 | R2 and R4, end-to-end tests |
-| [Member 3](member3/) | D3, D5 | R3, R5 and R7 |
-| [Member 4](member4/) | D6, D7, D9 | N1, N2 and N3 |
+Our team reviewed the system requirements, designed and ran tests for R1–R7, recorded defects, evaluated usability and reported quality findings. The original application and requirements are in [system](system/). The deliverables are organised by D1–D9.
+
+## Team members
+
+| Name | Role | Deliverables | Requirements |
+| --- | --- | --- | --- |
+| Mohammad Aljaffan | Test lead | D1, D2, D8 | R1, R6 |
+| Mohammed Habbas Alhabbas | Automation | D4 | R2, R4 |
+| Yasser Abdullah Alquraishi | Test design and defects | D3, D5 | R3, R5, R7 |
+| Mohanad Ibrahim Alshabri | Usability and reporting | D6, D7, D9 | N1–N3 |
+
+The allocation follows the [original D8 work-allocation record](D8_Work_Allocation/D8_Work_Allocation.docx).
 
 ## Project deliverables
 
-| ID | File or folder |
+| ID | Deliverable |
 | --- | --- |
-| D1 | [Quality requirements](Member1/IS1476_D1_Quality_Requirements_Member1/D1_Quality_Requirements.docx) |
-| D2 | [Ambiguity log](Member1/IS1476_D2_Ambiguity_Log_Member1/D2_Ambiguity_Log.docx), [client rulings supplement](Member1/Test_Evidence/D2_Client_Rulings_Supplement.md) |
-| D3 | [Test plan and cases](member3/IS1476_D3_Test_Plan_and_Cases_Member3.docx) |
-| D4 | [Member 2 automation](Member2/), [Member 3 automation](member3/D4_Automated_Tests/), [R1/R6 tests](Member1/Test_Evidence/tests/qa/) |
-| D5 | [Defect log](member3/IS1476_D5_Defect_Log_Member3.docx) |
-| D6 | [Usability evaluation](member4/IS1476_D6_Usability_Evaluation_Member4/) |
-| D7 | [Quality report](member4/IS1476_D7_Quality_Report_Member4/) |
-| D8 | [Work allocation - existing signed record](Member1/IS1476_D8_Work_Allocation_Member1/D8_Work_Allocation.docx) |
-| D9 | [Presentation](member4/IS1476_D9_Presentation_Group4/) |
+| D1 | [Quality requirements](D1_Quality_Requirements/) |
+| D2 | [Ambiguity log and client clarifications](D2_Ambiguity_Log/) |
+| D3 | [Test plan and test cases](D3_Test_Plan_and_Cases/) |
+| D4 | [Automated test suite, R1–R7 evidence and runners](D4_Automated_Test_Suite/) |
+| D5 | [Defect log](D5_Defect_Log/) |
+| D6 | [Usability evaluation, screenshots, measurements and scripts](D6_Usability_Evaluation/) |
+| D7 | [Quality report and AI comparison evidence](D7_Quality_Report/) |
+| D8 | [Work allocation and supporting records](D8_Work_Allocation/) |
+| D9 | [Presentation slides (PPTX and PDF)](D9_Presentation/) |
 
-## Tests and supporting evidence
+## Running the tests
 
-Member 1's main folder has one folder for each of D1, D2 and D8. The three original Word files are restored without changing their contents. Read D2 with the client rulings supplement. The original [cover](Member1/Test_Evidence/Cover_Page.docx), [appendices](Member1/Test_Evidence/Appendices_A_to_D_Evidence.docx), client communication, R1/R6 tests and execution evidence are all in [Member1/Test_Evidence](Member1/Test_Evidence/). Separate contribution reports for D3, D4, D5 and D7 are removed from the current tree; the team deliverables remain unchanged. The signed D8 was not changed.
+Use JDK 17 or later. For the JUnit tests, place `junit-platform-console-standalone.jar` (JUnit Platform Console Standalone 1.10.2, as specified in the original team instructions) inside `system/`. The JAR is not tracked in the repository. See [system instructions](system/README.md). Run these commands from the repository root:
 
-- [R1/R6 revised results](Member1/Test_Evidence/tests/qa/Revised_Results.tsv): 34 checks, 27 pass and 7 fail.
-- [Extra R1/R6 results](Member1/Test_Evidence/tests/qa/Supplement_Results.tsv): 12 checks, 8 pass and 4 fail. These support existing defects DEF-07 and DEF-04.
-- [Original evidence](Member1/Test_Evidence/Original_Test_Evidence/): earlier assumptions and results, kept for traceability.
-- [Member 1 notes](Member1/Test_Evidence/README.md): test methods, AI use and items to check.
+| Suite | Linux/macOS | Windows |
+| --- | --- | --- |
+| Designed JUnit suite (R2–R5, R7 and end-to-end) | `sh D4_Automated_Test_Suite/run_tests.sh` | `D4_Automated_Test_Suite\\run_tests.bat` |
+| R1/R6 diagnostic checks | `bash D4_Automated_Test_Suite/run-member1-checks.sh` | `powershell -ExecutionPolicy Bypass -File D4_Automated_Test_Suite/run-member1-checks.ps1` |
+| R1/R6 AI diagnostic run | `bash D4_Automated_Test_Suite/run-ai-checks.sh` | `powershell -ExecutionPolicy Bypass -File D4_Automated_Test_Suite/run-ai-checks.ps1` |
+| Separate AI-generated R2/R4 suite | `sh D7_Quality_Report/AI_Comparison_R2_R4/run_ai_suite.sh` | `D7_Quality_Report\\AI_Comparison_R2_R4\\run_ai_suite.bat` |
 
-The extra tests are not yet included in the other members' reports. The 142-check team total in those reports has not been changed.
+The designed JUnit suite includes the nine original qa classes. Fixtures use the original seed data or explicitly added in-memory data; end-to-end tests use the local WebApp. Recorded results are in [D4](D4_Automated_Test_Suite/). The runners use the system folder as the application working directory and write fresh results there rather than overwriting archived evidence. Failures are expected on the supplied system.
 
-## How to run
+The original R2/R4 suite recorded 54 tests (38 pass, 16 fail); the combined JUnit report recorded 108 (82 pass, 26 fail). The R1/R6 revised diagnostics recorded 34 checks (27 pass, 7 fail), plus 12 additional checks (8 pass, 4 fail) supporting DEF-07 and DEF-04. The existing team reports use the earlier 142-check total; the additional 12 checks have not been integrated into those reports. The JUnit and diagnostic runners remain separate; a single command covering every team test has not been verified.
 
-Use JDK 17 or later. From the repository root:
+## Evidence and AI declaration
 
-- Linux/macOS: `bash Member1/run-member1-checks.sh`
-- Windows: `powershell -ExecutionPolicy Bypass -File Member1/run-member1-checks.ps1`
+- [D2 client ruling supplement](D2_Ambiguity_Log/D2_Client_Rulings_Supplement.md) and [client announcement](D2_Ambiguity_Log/Client_Announcement.webp).
+- [Original cover and appendices](D8_Work_Allocation/Supporting_Evidence/) contain client, manual test, execution and Git evidence.
+- [Original R1/R6 evidence](D4_Automated_Test_Suite/R1_R6/Original_Test_Evidence/) retains earlier assumptions, generated output, execution logs and guided design; the AI-R1-21 expectation was corrected after the client ruling.
+- [R1/R6 revised results](D4_Automated_Test_Suite/R1_R6/tests/qa/Revised_Results.tsv) and [supplementary results](D4_Automated_Test_Suite/R1_R6/tests/qa/Supplement_Results.tsv).
+- [R2/R4 AI comparison](D7_Quality_Report/AI_Comparison_R2_R4/) and [D7 Appendix A](D7_Quality_Report/02_Appendix_A_Test_and_AI_Evidence/) retain the original generated tests, prompts and results separately from designed tests.
+- ChatGPT assisted Mohammad Aljaffan with requirements review, drafting, guided design, diagnostic generation, execution and analysis. Generated and guided cases are not independently designed student tests; the original evidence is retained. The assessed comparison must distinguish designed tests from AI output.
 
-These scripts run both Member 1 diagnostic sets and save results in system/out-tests. Failures are expected on the supplied system. For the other tests, follow [Member 2 instructions](Member2/TESTS_README.md) and [Member 3 instructions](member3/D4_Automated_Tests/README.md). See [system instructions](system/README.md).
-
-The whole-team single-command JUnit setup and the extra results still need team review before final submission. AI test evidence is kept and identified as required by section 6 of the Project Brief.
+For D6 reproduction, use JDK 17+, Python 3, Playwright and Chromium. From `D6_Usability_Evaluation/05_Scripts/`, run `python3 run_usability_eval.py ../../system` in an independent working copy; the script writes data and screenshots, and the timings may vary. The script uses /tmp/d6out (Windows may need a path adjustment). D7 includes the report, Appendix A, measurement data, figures and figure script.
 
 ## Submission
 
-The client requires one archive named IS1476_Project_Team04 with D1 to D9 as separate deliverables and a copy of the repository. The team must check signatures, final report totals, test reproducibility and the presentation before submitting.
-
+Submit one archive named `IS1476_Project_Team04` containing all nine separate deliverables and a repository export, as required by the Project Brief and client ruling 11. Check signatures, report totals, reproducibility and the presentation before submission. Academic documents, original evidence and system source were retained; earlier removed contribution drafts remain in [Git history and the earlier backup](https://github.com/IsMohaa/IS1476_Project_Team04/tree/backup/member1-before-final-cleanup-b10ddda).

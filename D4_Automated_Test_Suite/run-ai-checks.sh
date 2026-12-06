@@ -3,6 +3,6 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 mkdir -p system/out system/out-tests
 javac -d system/out system/src/registration/*.java
-javac -cp system/out -d system/out-tests Member1/Test_Evidence/tests/qa/AI_R1_R6.java
+javac -cp system/out -d system/out-tests D4_Automated_Test_Suite/R1_R6/tests/qa/AI_R1_R6.java
 case "$(uname -s)" in MINGW*|MSYS*|CYGWIN*) sep=';' ;; *) sep=':' ;; esac
 java -cp "system/out${sep}system/out-tests" AI_R1_R6

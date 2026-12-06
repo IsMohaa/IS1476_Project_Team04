@@ -2,7 +2,7 @@
 rem IS 1476 - automated test suite (D4). Run from anywhere: run_tests.bat
 rem Compiles the application and the suite, runs every test, and writes the XML report.
 setlocal
-cd /d "%~dp0"
+cd /d "%~dp0..\system"
 
 set JUNIT=junit-platform-console-standalone.jar
 if not exist "%JUNIT%" (
@@ -18,7 +18,7 @@ javac -encoding UTF-8 -d build\app src\registration\*.java
 if errorlevel 1 exit /b 1
 
 echo [2/3] Compiling the test suite...
-javac -encoding UTF-8 -cp "build\app;%JUNIT%" -d build\tests tests\qa\*.java
+javac -encoding UTF-8 -cp "build\app;%JUNIT%" -d build\tests ..\D4_Automated_Test_Suite\tests\qa\*.java
 if errorlevel 1 exit /b 1
 
 echo [3/3] Running the tests...
